@@ -6,14 +6,6 @@
     "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/09/sgus1yfz.jpg",
     "activities": [
         {
-            "name": "「联合讨伐」",
-            "kind": "挑战活动",
-            "description": "讨伐期间需在规定时间内对首领造成尽可能多的伤害，伤害按比例转化为分数，根据首领机制做出对应操作可获得技巧得分，分数达到节点可获取星数。本期领主为热嘟噜噗男爵与流风美人，两项星数相加为本期总星数，可按排名获取[星之砂]、称号[狩猎专家]奖励。参与条件：权限等级≥21",
-            "startTime": "2026-11-01T04:00:00",
-            "endTime": "2026-11-29T22:59:59",
-            "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/10/28/b_9kRJCn.jpg"
-        },
-        {
             "name": "「星途一载·特别致谢」登录活动",
             "kind": "登录活动",
             "description": "星途同心赴新程，参与签到共计可获得[青空礼券]*1、[萌芽礼券]*1、[灿金闪碟]*300、[亮银闪碟]*300、[豪华礼物随机盒]*1、[星章抛光剂]*10、[精选旅人晋升礼盒]*50、[精选技能卡带礼盒]*50、[精选秘纹晋升礼盒]*50、[罐装干劲汽水]*8奖励！参与条件：权限等级≥2",
@@ -68,6 +60,14 @@
             "startTime": "2026-12-01T04:00:00",
             "endTime": "2026-12-30T22:59:59",
             "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
+        },
+        {
+            "name": "「猎影合围Beta」",
+            "kind": "挑战活动",
+            "description": "围猎任务在此，是勇者便揭下这份委托，参与这场战斗吧！完成或协助围猎可获得4星秘纹[柠柚好奇]、[季节波形]、[星章抛光剂]、[纹章提升材料]等奖励。参与条件：权限等级≥9",
+            "startTime": "2026-12-01T04:00:00",
+            "endTime": "2027-01-01T03:59:59",
+            "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/27/K2a4mnA7.jpg"
         }
     ]
 }
