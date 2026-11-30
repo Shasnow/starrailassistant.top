@@ -35,7 +35,7 @@
     },
     "stats": {
       "license": { "value": "AGPL-3.0", "label": "License" },
-      "platform": { "value": "Windows 10 / 11", "label": "Platform" },
+      "platform": { "value": "Windows / Linux / macOS", "label": "Platform" },
       "resolution": { "value": "1920 × 1080", "label": "Resolution" },
       "servers": { "value": "Official / Bilibili / Global", "label": "Servers" }
     },
@@ -212,7 +212,7 @@
     },
     "requirements": {
       "title": "Requirements",
-      "os": { "label": "OS", "value": "Windows 10 / 11 (64-bit)" },
+      "os": { "label": "OS", "value": "Windows / Linux / macOS (64-bit)" },
       "resolution": { "label": "Resolution", "value": "1920 × 1080 (client area)" },
       "admin": { "label": "Privileges", "value": "Administrator recommended" },
       "python": { "label": "Python", "value": "3.12 (PyPI installs only)" }
