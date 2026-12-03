@@ -133,6 +133,11 @@ Click `Setting` in the sidebar to open the tab where you can change SRA's settin
 - Image recognition confidence threshold: controls how strict the app is when recognizing in-game elements. The default is 0.90 (90%) and can be adjusted between 0 and 1
   in steps of 0.01. Higher values make recognition stricter (fewer false positives); lower values widen the range (false positives may occur).
 - Stop hotkey: sets a global hotkey that immediately stops the current task while it is running. The default is `F9`. Click the input box and press the hotkey you want to change it. Click elsewhere to cancel the change.
+- Overlay: enabled by default, draws an overlay on the game window. Expand it to control each part separately:
+  - Show border: draws a faint dark-red border around the game window; switches to a rotating rainbow light band while a task is running.
+  - Show debug info: shows the mouse position inside the game window as pixel and normalized coordinates in the top-left corner.
+  - Show logs: shows the latest console output in the overlay.
+  - The overlay window does not appear in the taskbar and does not steal focus from the game window.
 
 ### Game Launch Arguments
 
@@ -252,7 +257,6 @@ Click the version number quickly several times in "About" to reveal Developer Op
 
 - Enable developer options: master switch.
 - Save OCR images: when enabled, the app saves the images captured during OCR while running tasks, for analysis and debugging.
-- Show debug info in overlay: draws debug information on the in-game overlay; enable "Enable overlay" in Task Settings first, otherwise nothing is shown.
 - Enable custom backend: when enabled, SRA starts the backend with your own command instead of the bundled backend. The following fields appear:
   - Command / executable: for example `python`, `sra-cli`, `uv`, or an executable path; quoted paths are supported. Leave empty to use `python` from PATH.
   - Arguments: for example `main.py` or `-m SRACore`; when both command and arguments are empty, `main.py` is used.
@@ -326,6 +330,7 @@ Press `Ctrl+Shift+P` on any page of the app to open the command palette; press i
 - You can search by command name or command ID, for example "Toggle" or `view.toggleTheme`
 - `↑` / `↓` move the selection, `Enter` runs it; you can also click an entry with the mouse
 - Clicking the overlay outside the panel closes it
+- Developer command: `developer.toggleTaskRunning` ("Toggle task running state") directly inverts the task running state tracked by the frontend, useful for debugging state-driven behavior such as the overlay border.
 
 ## Notification Configuration
 
