@@ -8,21 +8,15 @@ import { Steps } from "@astrojs/starlight/components";
 
 ### How It Works
 
-SRA's extension system is a pluggable architecture built on "generic declaration + decorator registration + dynamic discovery":
+SRA's extension system is "generic declaration + decorator registration + dynamic discovery": an extension declares its config model with `BaseExtension[Config]`, registers with `@extension` at module import time, and SRA scans and imports top-level directories under `extensions/` that contain `__init__.py` at startup.
 
-1. **Configuration generics**: Each extension declares its own configuration type by inheriting `BaseExtension[YourConfig]`, where `YourConfig` is a Pydantic `BaseModel`. The generic parameter lets the framework know which configuration the extension requires and automatically generates a JSON Schema for the frontend to render configuration forms.
+Mechanism details are not repeated here; follow the references as needed:
 
-2. **Decorator registration**: The `@extension` decorator automatically registers the extension class and its configuration model in the global `ExtensionRegistry` when the module is imported. The extension identifier (ID, by default the class name with the `Extension` suffix removed), display name, description, whether it is a background extension (`background`), and whether it contains execution logic (`executable`) can all be declared here.
+- Scanning rules, module naming, dependency tracking, and registration: [Extension Scanning and Registration](/en/reference/extension/scan-and-register/)
+- Instance creation, foreground/background runs, stopping, configuration changes, and hot reload: [Extension Lifecycle](/en/reference/extension/lifecycle/)
+- Multilingual display names and config text: [Extension Localization](/en/reference/extension/localization/)
 
-3. **Dynamic discovery**: At startup, SRA calls `load_extensions()`, which scans every top-level directory under `extensions/` that contains `__init__.py` (a directory package) and imports it, triggering the module-level `@extension` decorator to complete registration. Legacy single-file `extensions/xxx.py` modules only produce a warning and are then ignored.
-
-4. **Running and configuration**: `ExtensionRunner` instantiates extensions and injects `IOperator`; extensions can perform real operations such as screenshots, clicks, and OCR through `self.operator`. `ExtensionConfigManager` loads and saves each extension's configuration from `extensions.json`.
-
-5. **Execution form**: `executable=True` by default; the extension implements `run()` and is run via `extension run <id>`. When declared with `executable=False`, the extension has no run entry point and only provides configuration plus enable/disable, which suits extensions that "modify existing behavior".
-
-6. **Post-task-registration hook**: Any extension can override the class method `on_tasks_registered` to read or wrap task classes at application startup, after task/extension hot reload, and after its own configuration changes, thereby taking over or wrapping task behavior without modifying task code.
-
-In short: **create an extension directory containing `__init__.py` under `extensions/`, define a configuration model and inherit `BaseExtension[Config]`, register it with the `@extension` decorator, and SRA will automatically discover and register your extension at startup. If you need to modify the behavior of existing tasks, plug in declaratively with `executable=False` + `on_tasks_registered`.**
+The rest of this page keeps only the minimum examples needed to get started.
 
 ### Extensions vs. Tasks vs. Commands
 
@@ -101,7 +95,7 @@ In short:
 
    - `class MyExtension(BaseExtension[MyConfig])` — declares the configuration type through the generic parameter `MyConfig`. The framework extracts the configuration model from it and registers it automatically.
    - `@extension(...)` — the registration decorator; common parameters:
-     - `extension_id` — registration identifier, by default the class name with the `Extension` suffix removed; both the CLI and `extensions.json` use it.
+     - `identifier` — registration identifier, by default the class name with the `Extension` suffix removed; both the CLI and `extensions.json` use it. Use the `Publisher.Extension` form when publishing to the extension market. The old `extension_id` parameter still works but is deprecated and logs a warning.
      - `name` / `description` — display name and functional description; if omitted, `name` defaults to the class name and `description` defaults to the first line of the docstring. When the extension directory provides `locales/`, localized text takes precedence.
      - `background=True` — declares a background polling extension; see "Background Extensions" below.
      - `executable=False` — declares an extension without execution logic that only provides configuration and enable/disable; see "Extensions Without Execution Logic" below.
@@ -161,6 +155,9 @@ In short:
            print("执行失败后调用，可用于错误恢复")
    ```
 
+   Exact trigger conditions for each callback (including `ThreadStoppedError` and background extensions) are in
+   [Extension Lifecycle · Callback Summary](/en/reference/extension/lifecycle/#8-callback-summary).
+
 7. Run SRA to test your extension.
 
    Make sure your extension directory is placed under `extensions/`. Run SRA-cli:
@@ -168,8 +165,8 @@ In short:
    ```text
    sra> extension list
    已注册 2 个扩展：
-     Hello     问候               HelloExtension (config: HelloConfig)    简单的问候示例...
-     MyExtension  我的扩展          MyExtension (config: MyConfig)          这是一个自定义扩展
+     Hello (问候)  ->  HelloExtension (config: HelloConfig)  - 简单的问候示例...
+     MyExtension (我的扩展)  ->  MyExtension (config: MyConfig)  - 这是一个自定义扩展
 
    sra> extension run MyExtension
    [MyExtension] (1/1) 目标: 星穹列车
@@ -319,85 +316,13 @@ For a complete example, see `extensions/account_switch/`: it uses `executable=Fa
 
 ## Extension Localization
 
-An extension's display name, field descriptions, and enum labels can all follow the UI language; resources live in the extension directory's `locales/`:
+Display names, field descriptions, and enum labels can follow the UI language. For directory layout, key rules, `alias` handling, and fallback order, see [Extension Localization](/en/reference/extension/localization/).
 
-```text
-extensions/MyExtension/
-├── __init__.py
-└── locales/
-    ├── zh-CN.json
-    ├── en-US.json
-    └── ru-RU.json
-```
+To get started, place `locales/zh-CN.json`, `en-US.json`, and `ru-RU.json` in the extension directory and use flat keys `name`, `description`, `<field>.title`, `<field>.description`, and `<field>.labels`.
 
-Keys are the field keys in the configuration model (use `alias` when the field declares one):
+## Distributing Extensions
 
-| Key | Purpose |
-|---|---|
-| `name` / `description` | Extension display name and description, overriding the values in `@extension(name=..., description=...)` |
-| `<field>.title` | Field title, overriding `Field(title=...)` (the field name when not declared) |
-| `<field>.description` | Field description, overriding `Field(description=...)` |
-| `<field>.labels` | Enum label array, in the same order as declared in `Literal` / `enum` |
-
-Taking the `MyConfig` from step 3 (`target`, `count`, `verbose`) as an example:
-
-```json
-// locales/zh-CN.json
-{
-  "name": "我的扩展",
-  "description": "这是一个自定义扩展",
-  "target.title": "目标",
-  "target.description": "目标名称",
-  "count.title": "执行次数",
-  "count.description": "执行次数（1-100）",
-  "verbose.description": "是否输出详细日志"
-}
-```
-
-```json
-// locales/en-US.json
-{
-  "name": "My Extension",
-  "description": "A custom extension",
-  "target.title": "Target",
-  "target.description": "Target name",
-  "count.title": "Repeat count",
-  "count.description": "How many times to run (1-100)",
-  "verbose.description": "Print detailed logs"
-}
-```
-
-Enum field labels align with the declaration order:
-
-```python
-difficulty: Literal["lowest", "highest", "current"] = "current"
-```
-
-```json
-{
-  "difficulty.labels": ["Lowest difficulty", "Highest difficulty", "Current difficulty"]
-}
-```
-
-Behavior notes:
-
-1. **Language source** — taken from the UI language corresponding to `Display.Language` in `settings.json`, consistent between the CLI and the server; after switching languages, re-fetch the schema for it to take effect.
-2. **Backend composes monolingual text** — `get_schema()` replaces `title` / `description` with the current language's monolingual text and writes enum labels to `x-enum-labels`;
-   the display names and descriptions in `extension list` also come from `locales` (falling back to the values in the decorator when absent).
-3. **Fallback rules** — keys missing in the current language fall back to Chinese; a missing `locales/` or invalid JSON only logs a warning and does not affect extension loading.
-4. **Display text only** — field keys, types, default values, and enum values are unchanged, so existing configurations remain valid.
-
-:::note
-File names under `locales/` use BCP-47 (`zh-CN.json`, `en-US.json`, `ru-RU.json`), which differs from the lowercase language keys in the backend
-`resources.toml` (`zh-cn`, `en-us`, `ru-ru`). To add a new language, you also need to enable it in
-`SUPPORTED_LANGS` in `SRACore/extension/locales.py`; see [Adding a UI Language](/en/tutorials/add-localization) for the full steps.
-:::
-
-:::caution
-If you translate only the fields without providing `name` / `description`, the extension list still shows the Chinese name from the decorator; conversely, if you translate only the name and not the fields,
-the configuration dialog mixes Chinese and English. We recommend keeping the key sets of all three JSON files identical;
-`python -m pytest tests/test_russian_localization.py` verifies that no Chinese remains in extension display names or schemas in Russian mode.
-:::
+When development is done, follow [Extension Repository, Integration, and Publishing](/en/reference/extension/repository-and-release/) to package, test, and submit to the index. End-user search, installation, upgrade, and uninstallation are covered in [Extension Market](/en/reference/extension/market/).
 
 ## Background Extensions
 
@@ -439,30 +364,17 @@ class MonitorExtension(BaseExtension[MonitorConfig]):
 
 ### Execution Model
 
-Background extensions run quite differently from single-run extensions:
+Background extensions are called repeatedly by a shared polling thread: the instance is created once, lifecycle callbacks are not invoked, and an exception automatically stops the extension. For the full differences from foreground extensions, see [Extension Lifecycle · Background Run](/en/reference/extension/lifecycle/#3-background-run).
 
-|  | Single-run extension | Background extension |
-|---|---|---|
-| Declaration | `@extension(...)` | `@extension(..., background=True)` |
-| Start command | `extension run <id>` | `extension run <id>` (dispatched automatically) |
-| Thread model | Owns a dedicated thread, mutually exclusive with tasks | **Shares the polling thread**; multiple background extensions can run at the same time |
-| `run()` calls | Runs once, then ends | **Called repeatedly on a schedule**, with about 500 ms between calls |
-| Stop command | `extension stop` (no arguments) | `extension stop <id>` (specify the ID) |
-| Configuration hot update | Not supported (requires re-running) | Supported; the instance is replaced automatically after a configuration change, without interrupting the thread |
-
-Key design points:
-
-1. **Shared thread** — all background extensions share one polling thread; `_background_loop` iterates over all enabled background extensions every 500 ms and calls their `run()`. This means multiple background extensions are polled **serially**, and one extension's blocking `run()` delays the scheduling of subsequent extensions.
-2. **`run()` should return quickly** — each `run()` call should complete one round of work and return promptly, delegating long waits to `stop_event.wait()` rather than `time.sleep()`, so stop requests are honored immediately.
-3. **Automatic dispatch** — `extension run <id>` checks the extension's `background` flag: background extensions go through `start_extension()`, while single-run extensions go through `run_in_thread()`, so users do not need to distinguish.
+When writing one, just keep `run()` short, non-blocking, and repeatable, and use `stop_event.wait()` instead of `time.sleep()`.
 
 ### CLI Operations
 
 ```text
 sra> extension list
-已注册 3 个扩展：
-  AutoPlayer  自动演奏    AutoPlayerExtension (config: AutoPlayerConfig)    按 JSON 乐谱自动演奏...
-  Monitor     状态监控    MonitorExtension (config: MonitorConfig)        定期检查游戏状态
+已注册 2 个扩展：
+  AutoPlayer (自动演奏)  ->  AutoPlayerExtension (config: AutoPlayerConfig)  - 按 JSON 乐谱自动演奏...
+  Monitor (状态监控)  ->  MonitorExtension (config: MonitorConfig)  - 定期检查游戏状态
 
 sra> extension run Monitor
 已启动后台扩展 'Monitor'
@@ -484,25 +396,13 @@ Using `extension stop <id>` on a non-background extension reports: `扩展 '<id>
 
 ### Configuration Hot Update
 
-Background extensions support configuration hot updates — after a configuration change, the framework **replaces the instance automatically**, with no manual restart:
+After a configuration change, the framework creates a new instance with the new configuration and replaces the old one; the shared polling thread is not interrupted. For the trigger chain and foreground differences, see [Extension Lifecycle · Configuration Changes](/en/reference/extension/lifecycle/#5-configuration-changes).
 
-1. The user changes a background extension's configuration through the frontend or `extension config`
-2. `ExtensionConfigManager.set()` triggers the `reload_extension` callback
-3. The framework creates a brand-new extension instance with the new configuration and replaces the old instance in `self.extensions[id]`
-4. The shared polling thread is **not interrupted**; the next round naturally uses the new instance
-
-This means extension developers need no special handling for configuration updates — reading `self.config` on each `run()` call automatically uses the latest configuration.
+Extension developers need no special handling: read `self.config` on each `run()` call to use the latest configuration.
 
 ### Behavior of `extension reload`
 
-`extension reload` re-scans the `extensions/` directory and re-imports all modules. For running background extensions:
-
-1. Record the list of currently active background extension IDs
-2. Stop all background extensions
-3. Re-import the modules (triggering the `@extension` decorator to register again)
-4. Automatically restart background extensions that still exist (were not deleted)
-
-So after modifying background extension code, developers can simply run `extension reload` to hot-reload, without restarting SRA.
+Reload re-scans and re-imports modules, stops running background extensions first, and restarts those that still exist. The full order is in [Extension Lifecycle · Hot Reload](/en/reference/extension/lifecycle/#6-hot-reload), so after editing code you can simply run `extension reload` without restarting SRA.
 
 ### Complete Example: Real-Time Event Monitoring
 

@@ -8,21 +8,16 @@ import { Steps } from "@astrojs/starlight/components";
 
 ### 工作原理
 
-SRA 的扩展系统是一套"泛型声明 + 装饰器注册 + 动态发现"的可插拔架构：
+SRA 的扩展系统是「泛型声明 + 装饰器注册 + 动态发现」：扩展通过 `BaseExtension[Config]` 声明配置模型，
+用 `@extension` 在模块导入时注册，SRA 启动时扫描 `extensions/` 下包含 `__init__.py` 的一级目录并导入。
 
-1. **配置泛型**：每个扩展通过继承 `BaseExtension[YourConfig]` 声明自己的配置类型，`YourConfig` 是一个 Pydantic `BaseModel`。泛型参数让框架在编译期就知道扩展需要哪些配置，并能自动生成 JSON Schema 供前端渲染配置表单。
+机制细节不在本文重复，请按需查阅：
 
-2. **装饰器注册**：`@extension` 装饰器在模块导入时自动将扩展类及其配置模型注册到全局 `ExtensionRegistry`。扩展标识（ID，默认由类名去掉 `Extension` 后缀生成）、展示名称、描述、是否后台扩展（`background`）、是否包含执行逻辑（`executable`）都可在此声明。
+- 扫描规则、模块命名、依赖跟踪与注册：[扩展扫描与注册](/reference/extension/scan-and-register/)
+- 实例创建、前台/后台运行、停止、配置变更与热重载：[扩展生命周期](/reference/extension/lifecycle/)
+- 展示名与配置文案的多语言：[扩展本地化](/reference/extension/localization/)
 
-3. **动态发现**：SRA 启动时调用 `load_extensions()`，扫描 `extensions/` 下每个包含 `__init__.py` 的一级目录（目录包）并导入，触发模块顶层的 `@extension` 装饰器完成注册。遗留的单文件 `extensions/xxx.py` 只会记录 warning 后被忽略。
-
-4. **运行与配置**：`ExtensionRunner` 负责实例化扩展并注入 `IOperator`，扩展可通过 `self.operator` 执行截图、点击、OCR 等实际操作。`ExtensionConfigManager` 负责从 `extensions.json` 加载和保存各扩展的配置。
-
-5. **执行形态**：默认 `executable=True`，扩展实现 `run()`，通过 `extension run <id>` 运行；声明 `executable=False` 时扩展没有运行入口，只提供配置与启用/禁用，适合“修改现有行为”的扩展。
-
-6. **任务注册后钩子**：任何扩展都可重写类方法 `on_tasks_registered`，在应用启动、任务/扩展热重载以及自身配置变更后读写任务类，从而在不改任务代码的前提下接管或包装任务行为。
-
-简单来说：**在 `extensions/` 下创建一个包含 `__init__.py` 的扩展目录，定义配置模型并继承 `BaseExtension[Config]`，用 `@extension` 装饰器注册，SRA 启动时就会自动发现并注册你的扩展；如果需要修改现有任务的行为，用 `executable=False` + `on_tasks_registered` 声明式接入。**
+下面只保留上手所需的最小示例。
 
 ### 扩展 vs 任务 vs 命令
 
@@ -101,7 +96,7 @@ SRA 有三种可插拔模块，它们共享"动态发现"机制但定位不同�
 
    - `class MyExtension(BaseExtension[MyConfig])` — 通过泛型参数 `MyConfig` 声明配置类型。框架会自动从中提取配置模型并注册。
    - `@extension(...)` — 注册装饰器，常用参数：
-     - `extension_id` — 注册标识，默认取类名并去掉 `Extension` 后缀；CLI 与 `extensions.json` 都用它。
+     - `identifier` — 注册标识，默认取类名并去掉 `Extension` 后缀；CLI 与 `extensions.json` 都用它。发布到扩展市场时应使用 `Publisher.Extension` 形式。旧参数 `extension_id` 仍可用但已弃用，会记录 warning。
      - `name` / `description` — 展示名称与功能描述；不传时 `name` 默认使用类名，`description` 默认使用 docstring 首行。扩展目录提供 `locales/` 时以本地化文案优先。
      - `background=True` — 声明为后台轮询扩展，见下文「后台扩展」。
      - `executable=False` — 声明为无执行逻辑扩展，只提供配置与启用/禁用，见下文「无执行逻辑扩展」。
@@ -161,6 +156,9 @@ SRA 有三种可插拔模块，它们共享"动态发现"机制但定位不同�
            print("执行失败后调用，可用于错误恢复")
    ```
 
+   各回调的精确触发条件（包括 `ThreadStoppedError` 与后台扩展的差异）见
+   [扩展生命周期 · 回调一览](/reference/extension/lifecycle/#8-回调一览)。
+
 7. 运行 SRA 测试你的扩展。
 
    确保你的扩展目录已放在 `extensions/` 下。运行 SRA-cli：
@@ -168,8 +166,8 @@ SRA 有三种可插拔模块，它们共享"动态发现"机制但定位不同�
    ```text
    sra> extension list
    已注册 2 个扩展：
-     Hello     问候               HelloExtension (config: HelloConfig)    简单的问候示例...
-     MyExtension  我的扩展          MyExtension (config: MyConfig)          这是一个自定义扩展
+     Hello (问候)  ->  HelloExtension (config: HelloConfig)  - 简单的问候示例...
+     MyExtension (我的扩展)  ->  MyExtension (config: MyConfig)  - 这是一个自定义扩展
 
    sra> extension run MyExtension
    [MyExtension] (1/1) 目标: 星穹列车
@@ -319,85 +317,16 @@ class TaskHookExtension(BaseExtension[HookConfig]):
 
 ## 扩展的本地化
 
-扩展的展示名、字段说明与枚举标签都可以跟随界面语言切换，资源放在扩展目录的 `locales/` 下：
+展示名、字段说明与枚举标签可以跟随界面语言切换。目录结构、键规则、`alias` 处理与回退顺序见
+[扩展本地化](/reference/extension/localization/)。
 
-```text
-extensions/MyExtension/
-├── __init__.py
-└── locales/
-    ├── zh-CN.json
-    ├── en-US.json
-    └── ru-RU.json
-```
+上手只需记住：在扩展目录放 `locales/zh-CN.json`、`en-US.json`、`ru-RU.json`，使用扁平键
+`name`、`description`、`<字段>.title`、`<字段>.description`、`<字段>.labels`。
 
-键就是配置模型里的字段键名（字段声明了 `alias` 时用 `alias`）：
+## 分发扩展
 
-| 键 | 作用 |
-|---|---|
-| `name` / `description` | 扩展的展示名与说明，覆盖 `@extension(name=..., description=...)` 的取值 |
-| `<字段>.title` | 字段标题，覆盖 `Field(title=...)`（未声明时是字段名） |
-| `<字段>.description` | 字段说明，覆盖 `Field(description=...)` |
-| `<字段>.labels` | 枚举标签数组，顺序与 `Literal` / `enum` 的声明顺序一致 |
-
-以第 3 步的 `MyConfig`（`target`、`count`、`verbose`）为例：
-
-```json
-// locales/zh-CN.json
-{
-  "name": "我的扩展",
-  "description": "这是一个自定义扩展",
-  "target.title": "目标",
-  "target.description": "目标名称",
-  "count.title": "执行次数",
-  "count.description": "执行次数（1-100）",
-  "verbose.description": "是否输出详细日志"
-}
-```
-
-```json
-// locales/en-US.json
-{
-  "name": "My Extension",
-  "description": "A custom extension",
-  "target.title": "Target",
-  "target.description": "Target name",
-  "count.title": "Repeat count",
-  "count.description": "How many times to run (1-100)",
-  "verbose.description": "Print detailed logs"
-}
-```
-
-枚举字段的标签按声明顺序对齐：
-
-```python
-difficulty: Literal["lowest", "highest", "current"] = "current"
-```
-
-```json
-{
-  "difficulty.labels": ["Lowest difficulty", "Highest difficulty", "Current difficulty"]
-}
-```
-
-行为说明：
-
-1. **语言来源** — 取 `settings.json` 中 `Display.Language` 对应的界面语言，CLI 与服务端一致；切换语言后重新获取 schema 即可生效。
-2. **后端合成单语** — `get_schema()` 会把 `title` / `description` 替换为当前语言的单语文本，枚举标签写入 `x-enum-labels`；
-   `extension list` 中的展示名与说明也来自 `locales`（没有时回退装饰器里的值）。
-3. **回退规则** — 当前语言缺少的键回退中文；`locales/` 不存在或 JSON 非法只记录 warning，不影响扩展加载。
-4. **只改展示文本** — 字段键名、类型、默认值与枚举值不变，已有配置仍然有效。
-
-:::note
-`locales/` 下的文件名使用 BCP-47（`zh-CN.json`、`en-US.json`、`ru-RU.json`），与后端 `resources.toml` 的小写语言键
-（`zh-cn`、`en-us`、`ru-ru`）不同。要新增一门语言，还需要放开 `SRACore/extension/locales.py` 的
-`SUPPORTED_LANGS`，完整步骤见 [添加界面语言](/tutorials/add-localization)。
-:::
-
-:::caution
-只翻译字段而不提供 `name` / `description` 时，扩展列表仍显示装饰器里的中文名称；反之只翻译名称不翻译字段时，
-配置弹窗会出现中英混排。建议三份 JSON 的键集完全一致，`python -m pytest tests/test_russian_localization.py`
-会校验俄语模式下扩展展示名与 schema 中没有残留中文。
-:::
+开发完成后，按[扩展仓库、联调与发布](/reference/extension/repository-and-release/)打包、联调并提交索引；
+终端用户的搜索、安装、升级与卸载见[扩展市场](/reference/extension/market/)。
 
 ## 后台扩展
 
@@ -439,30 +368,18 @@ class MonitorExtension(BaseExtension[MonitorConfig]):
 
 ### 运行机制
 
-后台扩展与单次扩展的运行方式完全不同：
+后台扩展由共享轮询线程反复调用 `run()`：实例只创建一次，不触发生命周期回调，异常会自动停止该扩展。
+与前台扩展的完整差异见[扩展生命周期 · 后台运行](/reference/extension/lifecycle/#3-后台运行)。
 
-|  | 单次扩展 | 后台扩展 |
-|---|---|---|
-| 声明 | `@extension(...)` | `@extension(..., background=True)` |
-| 启动命令 | `extension run <id>` | `extension run <id>`（自动分发） |
-| 线程模型 | 独占线程，与任务互斥 | **共享轮询线程**，多个后台扩展可同时运行 |
-| `run()` 调用 | 执行一次后结束 | **被周期性重复调用**，每轮调用间间隔约 500ms |
-| 停止命令 | `extension stop`（无参数） | `extension stop <id>`（指定 ID） |
-| 配置热更新 | 不支持（需重新运行） | 支持，修改配置后自动替换实例，不中断线程 |
-
-关键设计：
-
-1. **共享线程** — 所有后台扩展共享一个轮询线程，`_background_loop` 每 500ms 遍历所有已启用的后台扩展并调用其 `run()`。这意味着多个后台扩展是**串行轮询**的，一个扩展的 `run()` 阻塞会影响后续扩展的调度。
-2. **`run()` 应快速返回** — 每次 `run()` 调用应完成一轮工作后及时返回，将长时间等待交给 `stop_event.wait()` 而非 `time.sleep()`，这样停止请求能被立即响应。
-3. **自动分发** — `extension run <id>` 会检查扩展的 `background` 标志：后台扩展走 `start_extension()`，单次扩展走 `run_in_thread()`，用户无需区分。
+编写时只需保证 `run()` 短小、非阻塞、可重复调用，并用 `stop_event.wait()` 代替 `time.sleep()`。
 
 ### CLI 操作
 
 ```text
 sra> extension list
-已注册 3 个扩展：
-  AutoPlayer  自动演奏    AutoPlayerExtension (config: AutoPlayerConfig)    按 JSON 乐谱自动演奏...
-  Monitor     状态监控    MonitorExtension (config: MonitorConfig)        定期检查游戏状态
+已注册 2 个扩展：
+  AutoPlayer (自动演奏)  ->  AutoPlayerExtension (config: AutoPlayerConfig)  - 按 JSON 乐谱自动演奏...
+  Monitor (状态监控)  ->  MonitorExtension (config: MonitorConfig)  - 定期检查游戏状态
 
 sra> extension run Monitor
 已启动后台扩展 'Monitor'
@@ -484,25 +401,16 @@ sra> extension stop Monitor
 
 ### 配置热更新
 
-后台扩展支持配置热更新——修改配置后，框架会**自动替换实例**，无需手动重启：
+修改配置后框架会用新配置创建实例并替换旧实例，共享轮询线程不中断。触发链与前台扩展的差异见
+[扩展生命周期 · 配置变更](/reference/extension/lifecycle/#5-配置变更)。
 
-1. 用户通过前端或 `extension config` 修改了某个后台扩展的配置
-2. `ExtensionConfigManager.set()` 触发 `reload_extension` 回调
-3. 框架用新配置创建一个全新的扩展实例，替换 `self.extensions[id]` 中的旧实例
-4. 共享轮询线程**不中断**，下一轮调用自然使用新实例
-
-这意味着扩展开发者无需为配置更新做任何特殊处理——每次 `run()` 调用时读取 `self.config` 即可自动使用最新配置。
+扩展开发者无需特殊处理，每次 `run()` 读取 `self.config` 即可使用最新配置。
 
 ### `extension reload` 的行为
 
-`extension reload` 会重新扫描 `extensions/` 目录、重新导入所有模块。对于正在运行的后台扩展：
-
-1. 记录当前活跃的后台扩展 ID 列表
-2. 停止所有后台扩展
-3. 重新导入模块（触发 `@extension` 装饰器重新注册）
-4. 对仍存在（未被删除）的后台扩展自动重新启动
-
-因此开发者在修改后台扩展代码后，直接 `extension reload` 即可热加载，无需重启 SRA。
+重载会重新扫描并导入模块，对运行中的后台扩展先停止、重载后再重启仍存在的扩展。
+完整顺序见[扩展生命周期 · 热重载](/reference/extension/lifecycle/#6-热重载)，因此修改代码后直接
+`extension reload` 即可，无需重启 SRA。
 
 ### 完整示例：实时事件监控
 

@@ -9,6 +9,13 @@ Starting with the download, this guide walks you through the basic usage of SRA 
 > If you run into any problems with this guide, assume the developer is at fault first. Submit an [issue](https://github.com/Shasnow/StarRailAssistant/issues)
 > or report it in the official chat group.
 
+:::tip{icon="heart"}
+Install the SRA docs skill to turn your agent into an SRA expert.
+```bash
+npx skills add Shasnow/StarRailAssistant --skill sra-docs -g
+```
+:::
+
 ## Download
 
 Go to the [download page](/en/getting-started/download/) and choose a channel to download from.

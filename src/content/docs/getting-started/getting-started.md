@@ -9,6 +9,13 @@ sidebar:
 > 如果对使用过程/教程遇到任何问题，请首先怀疑开发者。提交[issue](https://github.com/Shasnow/StarRailAssistant/issues)
 > 或前往官方群聊中反馈。
 
+:::tip{icon="heart"}
+安装SRA文档技能，让您的 Agent 成为SRA高手。
+```bash
+npx skills add Shasnow/StarRailAssistant --skill sra-docs -g
+```
+:::
+
 ## 下载
 
 前往[下载页面](/getting-started/download/)选择渠道进行下载
@@ -279,7 +286,7 @@ SRA拥有多种敏感动作（包括但不限于**获取管理员权限**、**�
 面板最右侧的按钮有3种模式，通过展开右侧箭头来切换：
 
 - 启动当前配置：执行当前任务配置
-- 启动全部配置：从列表的第一个开始，执行所有已保存的任务配置，适用于多账号托管
+- 启动所有配置：从列表的第一个开始，执行所有已保存的任务配置，适用于多账号托管
 - 仅保存数据：仅保存当前配置但不执行任务
 
 我们会在[进阶操作](/getting-started/advance)中介绍如何创建更多配置以便为不同的账号运行不同的任务。

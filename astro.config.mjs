@@ -113,6 +113,11 @@ export default defineConfig({
             {
               label: "SRACore",
               items: [{ autogenerate: { directory: "reference/sracore" } }],
+            },
+            {
+              label: "扩展",
+              translations: { en: "Extensions" },
+              items: [{ autogenerate: { directory: "reference/extension" } }],
             }
           ],
         },
