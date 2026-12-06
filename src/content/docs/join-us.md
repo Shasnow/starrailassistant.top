@@ -8,6 +8,7 @@ description: 参与 StarRailAssistant 的开发、测试与文档维护
 - Github 仓库: [StarRailAssistant](https://github.com/Shasnow/StarRailAssistant)
 - QQ 用户交流群: [群号: 994571792](https://qm.qq.com/q/1oGjAXkegE)
 - QQ 用户交流群2: [群号: 829477581](https://qm.qq.com/q/1XVoXv4L6o)
+- QQ 开发者交流群: [群号: 821445062](https://qm.qq.com/q/6pG2lIsVHi)
 
 ## 参与贡献
 如果你想参与 StarRailAssistant 的维护，欢迎通过下面的方式加入我们。
