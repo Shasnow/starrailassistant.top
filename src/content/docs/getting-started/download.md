@@ -20,6 +20,15 @@ Mirror酱作为第三方分发平台，仅对下载加速服务收取费用，�
 Mirror酱也可以负责接下来的更新工作。
 :::
 
+:::tip
+也试试 mirrorchyan-cli ！
+
+准备好您的 Mirror酱 CDK, 然后运行以下命令下载 SRA：
+```bash
+npx mirrorchyan-cli download StarRailAssistant --cdk YOUR_CDK_HERE
+```
+:::
+
 ### 通过 GitHub Release 下载
 
 下载链接：[**GitHub Releases**](https://github.com/Shasnow/StarRailAssistant/releases/latest)

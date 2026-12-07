@@ -8,46 +8,43 @@ This page introduces SRA's more advanced features so you can get the most out of
 
 ## Multi-Account Management
 
-SRA lets you configure a separate automation profile for each account.
-The following instructions use the operation panel from version `2.0.0` and later as an example.
+SRA can keep one configuration per account and run them one after another in list order. The instructions below use the current operation panel.
 ![Operation panel](../../../../assets/img/use/operation2.png)
 
-### Create a New Profile
+### Create a Configuration
 
-Click the + button on the left of the operation panel to open the profile name input box.
-![Create a new profile](../../../../assets/img/use/advance/newplan.png)
-Enter a profile name and click the confirm button on the right to add a new profile to the configuration list.
-If the profile name is empty, the input box closes and nothing happens.
+Click the + button on the left of the operation panel (New config), enter a name, and click the confirm button on the right. Nothing is created when the name is empty.
+![Create a new configuration](../../../../assets/img/use/advance/newplan.png)
+
+Switch configurations with the "Current configuration" drop-down on the right of the operation panel; click the remove button next to it (Remove current config) to delete the current one.
 
 #### Example
 
-Each `configuration profile` corresponds to the automation setup for one account. Suppose you want to configure accounts A, B, and C.
+Each configuration corresponds to one account. Suppose you want to manage accounts A, B, and C:
 
-- For account A
-  Use the default profile Default and finish the task configuration on the `Task` tab. When using multi-account management:
-  These tasks **must be configured**:
-  - Click `Start Game` - select `Game Path`
-  - Click `Start Game` - check `Auto login` (fill in the account and password at the same time)
-  - Click `In the End` - check `Log out of the current account`
-    These tasks **must not be configured**:
+- Account A: use the default configuration Default and finish the task configuration on the Task tab. For multi-account management, these items **must** be set:
+  - Start Game → channel and game path (or enable "Use global settings")
+  - Start Game → check "Auto login"
+    - Password login: fill in the account and password, and it is recommended to enable "Always log in again"
+    - Cloud game QR login: set "Login method" to "QR code login (cloud game)"; login state is stored per configuration name and can be reused after the first scan
+  - In the End → check "Log out of the current account"
+  Do **not** check the following items in any configuration except the last one, or the remaining accounts will be interrupted:
   - Exit the game
-  - Exit SRA
+  - Close the program
   - Shut down
   - Sleep
-    After finishing the `task configuration`, the following actions save the current `configuration profile`:
-  - Switching profiles
-  - Running tasks
-  - Closing the window
-- For account B
-  Click the + button on the left of the operation panel, enter a profile name such as 'planB', and click the confirm button.
-  Open the configuration profile selector on the right to see the new planB profile. Select it, then configure planB the same way as the Default profile.
-- For account C
-  Same as above.
+- Account B: click + to create a configuration (for example `planB`), switch to it, and configure the game path, login method, and end actions the same way as Default.
+- Account C: create `planC` and configure it in the same way.
 
-Now we have three profiles: Default, planB, and planC. All that's left is to switch the button on the operation panel to `Launch All` mode and click it to start multi-account management.
-Profiles run from top to bottom: Default, then planB, then planC.
-For multi-account management to work as expected, we recommend checking `Always log in again` for each profile and filling in the account and password, so SRA logs in to the right account automatically when launching the game.
-You can now return to the SRA operation panel and click `Launch All` to start your multi-account automation.
+Switching configurations, running tasks, or closing the window saves the current configuration automatically; no manual save is needed.
+
+You now have three configurations: Default, planB, and planC. Switch the mode of the rightmost button on the operation panel to "Launch All" and click it to run them in list order.
+
+Recommendations:
+
+- For every configuration except the last, keep only "Log out of the current account" under "In the End"; leave "Exit the game", "Close the program", and similar actions to the last configuration or handle them manually.
+- With password login, enable "Always log in again" for each configuration so SRA switches to the right account; with cloud game QR login, SRA restores each account's saved login state by configuration name, so repeated scanning is usually unnecessary.
+- Cloud game login state is stored in `cache/cloudgame/<configuration>.json`; delete the corresponding file to make that account log in again.
 
 ## Custom Currency Wars Strategies
 

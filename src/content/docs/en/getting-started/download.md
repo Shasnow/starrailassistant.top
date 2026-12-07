@@ -20,6 +20,15 @@ Mirror Chyan is a third-party distribution platform. It only charges for the dow
 Mirror Chyan can also take care of subsequent updates.
 :::
 
+:::tip
+Also try mirrorchyan-cli!
+
+Prepare your Mirror Chyan CDK, then run the following command to download SRA:
+```bash
+npx mirrorchyan-cli download StarRailAssistant --cdk YOUR_CDK_HERE
+```
+:::
+
 ### Download via GitHub Release
 
 Download link: [**GitHub Releases**](https://github.com/Shasnow/StarRailAssistant/releases/latest)
@@ -167,7 +176,7 @@ the WebUI, tasks, extensions, image resources, and Chromium are all bundled.
 
 ```bash
 docker run -d --name sra-server -p 5073:5073 \
-  -e SRA_ACCESS_TOKEN=<你的令牌> \
+  -e SRA_ACCESS_TOKEN=<your-token> \
   -v sra-data:/root/.config/SRA \
   -v sra-log:/app/log \
   ghcr.io/shasnow/starrailassistant:latest
