@@ -1,16 +1,16 @@
 {
-  "version": "2026-11",
+  "version": "2026-12",
   "versionName": "国际服活动",
-  "startTime": "2026-11-24T10:00:00",
-  "endTime": "2026-12-08T10:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/e6460b8402226ae0801765ad89806525972c61b1.webp",
+  "startTime": "2026-12-08T10:00:00",
+  "endTime": "2026-12-22T10:00:59",
+  "cover": "https://resource.starrailassistant.top/ba/activity/e903dd3d1bdb2e3451655761412addd8a63c438f.png",
   "activities": [
     {
-      "name": "瘟疫危机～奇迹的松饼～-复刻-",
+      "name": "DIVE into OCEAN！",
       "description": "",
-      "startTime": "2026-11-24T10:00:00",
-      "endTime": "2026-12-08T10:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/e6460b8402226ae0801765ad89806525972c61b1.webp"
+      "startTime": "2026-12-08T10:00:00",
+      "endTime": "2026-12-22T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/e903dd3d1bdb2e3451655761412addd8a63c438f.png"
     }
   ]
 }
