@@ -1,16 +1,16 @@
 {
   "version": "2026-12",
   "versionName": "日服活动",
-  "startTime": "2026-11-25T10:00:00",
-  "endTime": "2026-12-09T10:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/40abca2464469bdd0009ae686851bbed96153abc.webp",
+  "startTime": "2026-12-09T10:00:00",
+  "endTime": "2026-12-23T10:00:59",
+  "cover": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp",
   "activities": [
     {
-      "name": "被操控的艺术～象牙之塔与不速之客～",
+      "name": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
       "description": "",
-      "startTime": "2026-11-25T10:00:00",
-      "endTime": "2026-12-09T10:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/40abca2464469bdd0009ae686851bbed96153abc.webp"
+      "startTime": "2026-12-09T10:00:00",
+      "endTime": "2026-12-23T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp"
     }
   ]
 }
