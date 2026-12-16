@@ -20,6 +20,20 @@
       "cover": ""
     },
     {
+      "name": "Imaginarium Theater: Pyro / Hydro / Geo",
+      "description": "Required Elements: Pyro, Hydro, and Geo. Opening Characters: Arlecchino, Bennett, Furina, Xingqiu, Navia, and Illuga. Special Guest Stars: Chasca, Varesa, Kinich, and Iansan.",
+      "startTime": "2026-12-01T04:00:00",
+      "endTime": "2027-01-01T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Spiral Abyss: Glistening Moon",
+      "description": "Blessing of the Abyssal Moon — Glistening Moon: Triggering Stellar-Conduct or Stellar Swirl DMG builds stacks; at 6 stacks, unleashes a shockwave dealing True DMG. Floor 11 grants +60% Cryo DMG and +60% Anemo DMG; Floor 12 First Half increases Stellar-Reaction DMG by 75%, Second Half increases active character's Anemo DMG by 75%.",
+      "startTime": "2026-12-16T04:00:00",
+      "endTime": "2027-01-16T03:59:59",
+      "cover": ""
+    },
+    {
       "name": "\"Bequeathed Bounty\"",
       "description": "The Version 7.3 Battle Pass is available for a limited time. Complete Battle Pass tasks to raise the Battle Pass level and claim rewards, including the Namecard \"Chronicle: Bequeathed Bounty.\"",
       "startTime": "2026-12-16T06:00:00",
@@ -45,6 +59,20 @@
       "description": "Companions from Natlan and Mondstadt gather for a special meeting. Noelle is in charge of preparations and safeguards the relic of Mondstadt's hero Vennessa, but something goes awry during the ceremony. Complete event tasks to obtain the 4-star claymore \"Fierce Lion's Fangs\" and its refinement materials.",
       "startTime": "2026-12-31T10:00:00",
       "endTime": "2027-01-18T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Imaginarium Theater: Electro / Cryo / Anemo",
+      "description": "Required Elements: Electro, Cryo, and Anemo. Opening Characters: Yae Miko, Beidou, Sandrone, Charlotte, Yumemizuki Mizuki, and Jahoda. Special Guest Stars: Nicole, Durin, Xilonen, and Aino.",
+      "startTime": "2027-01-01T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Spiral Abyss: Crowning Moon",
+      "description": "Blessing of the Abyssal Moon — Crowning Moon: While protected by a Shield, the active character's attacks unleash a shockwave dealing True DMG (once every 3s). Floor 11 grants +60% Pyro DMG and +60% Cryo DMG; Floor 12 First Half increases Superconduct DMG by 200% and Stellar-Conduct DMG by 75%, Second Half grants +75% corresponding Elemental DMG for 4s after triggering Swirl.",
+      "startTime": "2027-01-16T04:00:00",
+      "endTime": "2027-02-16T03:59:59",
       "cover": ""
     }
   ]
