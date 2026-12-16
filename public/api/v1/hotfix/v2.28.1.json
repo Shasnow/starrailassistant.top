@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "2.28.1",
+  "baseVersion": "2.28.0",
+  "generatedAt": "2026-12-16T13:40:22Z",
+  "sources": [
+    "https://cnb.cool/StarRailAssistant/StarRailAssistant/-/git/raw/v{version}/{path}",
+    "https://raw.githubusercontent.com/Shasnow/StarRailAssistant/v{version}/{path}"
+  ],
+  "files": [
+    {
+      "path": "SRACore/util/const.py",
+      "sha256": "7f05e26656c4826b0933596a18b979910413c82714ddc26c66ca3f0ff628c334",
+      "size": 1458
+    },
+    {
+      "path": "tasks/TrailblazePowerTask.py",
+      "sha256": "3c6575dd1958bc6cb95695fa4589a87157b2143d5a9a77f720307833625649c7",
+      "size": 37030
+    },
+    {
+      "path": "tasks/config/trailblaze_power.toml",
+      "sha256": "7560818838cfd8d2b95aad905e5d3cfba9f9752197d0cbb55fd81a4f11752bc7",
+      "size": 9173
+    }
+  ],
+  "deleted": []
+}
