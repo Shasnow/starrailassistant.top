@@ -1,9 +1,9 @@
 {
-  "version": "7.2",
-  "versionName": "Hour of Ruin",
-  "startTime": "2026-11-04T06:00:00",
-  "endTime": "2026-12-16T06:00:00",
-  "cover": "https://i0.hdslb.com/bfs/new_dyn/2e59edc3adb447b11b30b60d6c4ed8f1401742377.jpg",
+  "version": "7.3",
+  "versionName": "The World She Loves",
+  "startTime": "2026-12-16T06:00:00",
+  "endTime": "2027-01-27T06:00:00",
+  "cover": "https://fastcdn.hoyoverse.com/content-v2/hk4e/168359/9782eb1707a6df42020eee53767bd839_3292506167109247739.jpg",
   "activities": [
     {
       "name": "To Temper Thyself and Journey Far",
@@ -13,13 +13,6 @@
       "cover": "https://sdk.hoyoverse.com/upload/ann/2026/03/04/9e61fb52eb6c278d1c0c354a4cc12047_5706720538292727403_transformed.png"
     },
     {
-      "name": "Archon Quest \"Hour of Ruin\" Limited-Time Rewards",
-      "description": "Complete the Archon Quest within the time limit to obtain Primogems x560, character enhancement materials, and more.",
-      "startTime": "2026-11-04T11:00:00",
-      "endTime": "2026-12-15T14:59:59",
-      "cover": ""
-    },
-    {
       "name": "\"Where Kristall Roots Run Deep\" Area Exploration Limited-Time Rewards",
       "description": "After the version update, new Snezhnaya areas will be unlocked. Complete exploration quests within the time limit for an additional reward of Primogems x400.",
       "startTime": "2026-11-04T11:00:00",
@@ -27,32 +20,32 @@
       "cover": ""
     },
     {
-      "name": "The Grand Defense: Defy the Unjust Judgment",
-      "description": "Join the relief efforts to reduce the Withering threat, choose to invite a 4-star character, and earn Primogems, Crowns of Insight, and more.",
-      "startTime": "2026-11-04T11:00:00",
-      "endTime": "2026-12-16T05:59:59",
-      "cover": "https://sdk.hoyoverse.com/upload/ann/2026/09/24/405a55b86e5074691d97521dc6c0d5e5_6814700333827861367_transformed.png"
-    },
-    {
-      "name": "Repertoire of Myriad Melodies Update - Encounter: Interlude of the Long Journey",
-      "description": "A new album \"A Meeting on a Long Journey\" is available in the music event. Complete the performance quests within the time limit to earn additional Primogems.",
-      "startTime": "2026-11-04T11:00:00",
-      "endTime": "2026-12-15T14:59:59",
+      "name": "\"Bequeathed Bounty\"",
+      "description": "The Version 7.3 Battle Pass is available for a limited time. Complete Battle Pass tasks to raise the Battle Pass level and claim rewards, including the Namecard \"Chronicle: Bequeathed Bounty.\"",
+      "startTime": "2026-12-16T06:00:00",
+      "endTime": "2027-01-25T03:59:59",
       "cover": ""
     },
     {
-      "name": "Perilous Realm Trials",
-      "description": "Form three teams to face powerful foes. Complete challenges of different difficulties to earn Primogems, Sanctifying Elixir, and more.",
-      "startTime": "2026-11-11T10:00:00",
-      "endTime": "2026-12-15T03:59:59",
+      "name": "Archon Quest \"The World She Loves\" Limited-Time Rewards",
+      "description": "Complete Archon Quest Chapter VII: Act VII \"Dawn of Stainless Light\" and Act VIII \"The World She Loves\" within the time limit to obtain additional Primogems x620, Character Ascension Materials, and other rewards.",
+      "startTime": "2026-12-16T06:00:00",
+      "endTime": "2027-01-26T14:59:59",
       "cover": ""
     },
     {
-      "name": "Ley Line Overflow",
-      "description": "During the \"Ley Line Overflow\" event, successfully challenge a Blossom of Wealth or Blossom of Revelation and consume Original Resin to double your rewards. You can double your rewards up to 3 times a day!",
-      "startTime": "2026-12-07T04:00:00",
-      "endTime": "2026-12-14T03:59:59",
-      "cover": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/d76cdab75f5f952a213e564f6b0a5a51_4833124728348338813.jpg"
+      "name": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
+      "description": "The Forge Realm's Temper returns with the theme \"Game of Wits.\" This event includes 4 stages, some of which have special victory or defeat conditions and related special rules. Complete the stage challenges to claim rewards.",
+      "startTime": "2026-12-16T06:00:00",
+      "endTime": "2027-01-26T23:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Songs of the Wind and Flowers",
+      "description": "Companions from Natlan and Mondstadt gather for a special meeting. Noelle is in charge of preparations and safeguards the relic of Mondstadt's hero Vennessa, but something goes awry during the ceremony. Complete event tasks to obtain the 4-star claymore \"Fierce Lion's Fangs\" and its refinement materials.",
+      "startTime": "2026-12-31T10:00:00",
+      "endTime": "2027-01-18T03:59:59",
+      "cover": ""
     }
   ]
 }
