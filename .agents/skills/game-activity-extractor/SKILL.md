@@ -124,7 +124,7 @@ Extract or infer the following version-level fields:
 - Sign-in events (签到活动)
 - Combat/challenge events (战斗挑战活动)
 - Exploration events (区域探索活动)
-- Version-rotating challenges (版本轮换挑战)
+- Version-rotating challenges (版本轮换挑战 — e.g., HSR `混沌回忆`/`虚构叙事`/`末日幻影`/`异相仲裁`, Genshin `深境螺旋`/`幻想真境剧诗`; monthly fixed cycles: Imaginarium Theater 1st `04:00` → next 1st `03:59:59`, Spiral Abyss 16th `04:00` → next 16th `03:59:59`)
 
 **Exclude** the following types of content:
 
