@@ -2,8 +2,8 @@
   "version": "2026-12",
   "versionName": "国服活动",
   "startTime": "2026-11-26T14:00:00",
-  "endTime": "2026-12-17T14:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/9166afb38aaebf5080ef5a7d35f2991bf14e7795.webp",
+  "endTime": "2027-02-04T14:00:59",
+  "cover": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp",
   "activities": [
     {
       "name": "为谁而存的艺术~赝品与美学的归宿~",
@@ -17,7 +17,35 @@
       "description": "",
       "startTime": "2026-12-03T14:00:00",
       "endTime": "2026-12-17T14:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/9166afb38aaebf5080ef5a7d35f2991bf14e7795.webp"
+      "cover": "https://cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/1609130/2026/9/22/72511407mvjhlgbt.webp"
+    },
+    {
+      "name": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
+      "description": "",
+      "startTime": "2026-12-17T14:00:00",
+      "endTime": "2026-12-31T14:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/7bfa7f8cde1d23f48577fa7acb6f035aab7b7a67.webp"
+    },
+    {
+      "name": "复刻活动【月华梦骚】",
+      "description": "",
+      "startTime": "2026-12-31T14:00:00",
+      "endTime": "2027-01-07T14:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
+    },
+    {
+      "name": "活动【冬日天空下的文艺复兴 ～关于健全文化交流的探讨～】",
+      "description": "",
+      "startTime": "2027-01-07T14:00:00",
+      "endTime": "2027-01-21T14:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/29c7a4d0272d693e2c3f4311c7daebbc8986a3e1.webp"
+    },
+    {
+      "name": "复刻活动【Serenade Promenade】",
+      "description": "",
+      "startTime": "2027-01-21T14:00:00",
+      "endTime": "2027-02-04T14:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp"
     }
   ]
 }
