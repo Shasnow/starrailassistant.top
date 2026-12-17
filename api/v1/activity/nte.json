@@ -1,71 +1,56 @@
 {
-  "version": "1.5",
-  "versionName": "致电，空想迷数",
-  "startTime": "2026-11-05T06:00:00",
-  "endTime": "2026-12-17T05:59:59",
-  "cover": "https://yh.wanmei.com/resources/jpg/20261028/1143e95213edf3e640a992e3cee5bb82d695.jpg",
+  "version": "1.6",
+  "versionName": "绯愿的终幕曲",
+  "startTime": "2026-12-17T11:00:00",
+  "endTime": "2027-01-28T05:59:59",
+  "cover": "https://yh.wanmei.com/resources/jpg/20261216/114326fd0b3785b64f9896321d8a84a8aef8.jpg",
   "activities": [
     {
       "name": "环期赠礼",
+      "kind": "登录活动",
       "description": "签到活动。累计签到7日，即可获得质实骰子*10。",
-      "startTime": "2026-11-05T11:00:00",
-      "endTime": "2026-12-17T05:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/e274ca87fc4f3c5eb4ff90dc8a0491313546636978489848.jpg"
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-28T05:59:59",
+      "cover": ""
     },
     {
-      "name": "运通全城",
-      "description": "1.5版本限时活动，官方更新公告",
-      "startTime": "2026-11-05T11:00:00",
-      "endTime": "2026-12-17T05:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/9aaf97811d1f1dea6181c234818da8643546636978489848.jpg"
+      "name": "异象竞逐",
+      "kind": "挑战活动",
+      "description": "决战出海特洛市最强异象和最强异象猎人，参与可获得活动货币「炫光卡牌」，挑战赛取得一场胜利后获得称号「头号猎人」，可兑换环石、捏造骰子、方斯、浮冰影券等奖励。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-28T05:59:59",
+      "cover": ""
     },
     {
-      "name": "争锋赏宴·攻坚",
-      "description": "通关挑战关卡累积活动积分，赢取称号「盛宴·执锐」与环石等奖励。",
-      "startTime": "2026-11-05T11:00:00",
-      "endTime": "2026-12-17T05:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/abd1dd667974fe7d9985910563d63f683546636978489848.jpg"
-    },
-    {
-      "name": "集市分福",
-      "description": "参与活动获得分福货币，累计进度解锁大世界交互物品「流动占卜屋」等奖励。",
-      "startTime": "2026-11-05T11:00:00",
-      "endTime": "2026-12-17T05:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/5a7270904dae97fb073e3858f976cb493546636978489848.jpg"
+      "name": "昔日旧影",
+      "kind": "限时活动",
+      "description": "在记忆的碎片中追忆曾经的故事，参与挑战并完成限时任务，可获得环石、浮冰影券、方斯、特级猎人攻略、混沌染剂等奖励。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-28T05:59:59",
+      "cover": ""
     },
     {
       "name": "环期赏令",
-      "description": "完成环期任务获取历练值提升赏令等级，获取捏造骰子等奖励。",
-      "startTime": "2026-11-05T11:00:00",
-      "endTime": "2026-12-16T23:59:00",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/e8db1397ced4007264a4f69a17d003743546636978489848.jpg"
-    },
-    {
-      "name": "像素溢出",
-      "description": "在胡迪尼的魔术舞台等玩法中消耗本性像素可获得2倍奖励，每日额度可累计。",
-      "startTime": "2026-11-09T05:00:00",
-      "endTime": "2026-11-16T04:59:59",
+      "kind": "赏令",
+      "description": "完成环期任务获取历练值提升环期赏令等级，获取捏造骰子、金萝卜币、去噪底液、一封手写信、永恒的螺音等奖励。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-27T23:59:00",
       "cover": ""
     },
     {
-      "name": "征途坦荡",
-      "description": "TerraX「坦途」特别活动，驾驶战车角逐陆地之王，赢取TX纪念币。",
-      "startTime": "2026-11-13T10:00:00",
-      "endTime": "2026-12-17T05:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/6bf41f266d388cf9ce9825b34bfb31e13546636978489848.jpg"
-    },
-    {
-      "name": "渔获大作战",
-      "description": "在纳库佩达公园捕鱼点参与玩法并提升捕鱼等级获取奖励。",
-      "startTime": "2026-11-16T05:00:00",
-      "endTime": "2026-12-17T05:59:59",
+      "name": "活力焕能",
+      "kind": "限时活动",
+      "description": "活动期间，「都市闲趣」玩法中都市活力的消耗效率提升为2倍。",
+      "startTime": "2026-12-21T05:00:00",
+      "endTime": "2027-01-04T04:59:59",
       "cover": ""
     },
     {
-      "name": "夺金大作战",
-      "description": "活动期间粉爪大劫案中方斯的获取效率提升为2倍。",
-      "startTime": "2026-11-16T05:00:00",
-      "endTime": "2026-11-30T04:59:59",
+      "name": "零度同行",
+      "kind": "限时活动",
+      "description": "活动期间完成同行任务即可获得活动积分，提升同行等级，可累计获得环石、方斯、特级猎人攻略、无彩染剂、甲硬币等奖励。",
+      "startTime": "2026-12-25T10:00:00",
+      "endTime": "2027-01-28T05:59:59",
       "cover": ""
     }
   ]
