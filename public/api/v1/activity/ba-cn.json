@@ -1,24 +1,10 @@
 {
   "version": "2026-12",
   "versionName": "国服活动",
-  "startTime": "2026-11-26T14:00:00",
+  "startTime": "2026-12-17T14:00:00",
   "endTime": "2027-02-04T14:00:59",
   "cover": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp",
   "activities": [
-    {
-      "name": "为谁而存的艺术~赝品与美学的归宿~",
-      "description": "",
-      "startTime": "2026-11-26T14:00:00",
-      "endTime": "2026-12-17T14:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/121b69fc7b6a56f6ad3100591d717393420942b3.webp"
-    },
-    {
-      "name": "沙勒总决算",
-      "description": "",
-      "startTime": "2026-12-03T14:00:00",
-      "endTime": "2026-12-17T14:00:59",
-      "cover": "https://cdnimg-v2.gamekee.com/wiki2.0/pro/829/images/w_1920/h_1080/1609130/2026/9/22/72511407mvjhlgbt.webp"
-    },
     {
       "name": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
       "description": "",
