@@ -55,6 +55,20 @@
       "cover": ""
     },
     {
+      "name": "A Study in Divergence",
+      "description": "Use the special Kamera to view stereoscopic projections. Rotate and zoom the view while comparing the \"Original Scene\" and the \"Divergent Scene\" to spot the differences. Find 7 differences in a stage to complete the check challenge and claim rewards. A new stage unlocks each day for the first 5 days, for 5 stages in total.",
+      "startTime": "2026-12-18T10:00:00",
+      "endTime": "2026-12-28T03:59:59",
+      "cover": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg"
+    },
+    {
+      "name": "Stygian Onslaught",
+      "description": "Choose a difficulty and complete 3 consecutive time-limited battles, defeating all enemies to clear the challenge. Difficulties, from easiest to hardest: Normal, Advancing, Hard, Menacing, Fearless, and Dire. During the Disturbance Outbreak (12/23 - 1/2), Travelers at AR45+ who clear Hard or above can spend Resin to claim rewards from a chosen Domain of Blessing and accumulate Dire Prestige for extra Artifacts and Dust of Enlightenment.",
+      "startTime": "2026-12-23T10:00:00",
+      "endTime": "2027-01-26T03:59:59",
+      "cover": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/40da7ab1ce17afd008e7a10c6ee6e67b_3372052251159312794_transformed.jpg"
+    },
+    {
       "name": "Songs of the Wind and Flowers",
       "description": "Companions from Natlan and Mondstadt gather for a special meeting. Noelle is in charge of preparations and safeguards the relic of Mondstadt's hero Vennessa, but something goes awry during the ceremony. Complete event tasks to obtain the 4-star claymore \"Fierce Lion's Fangs\" and its refinement materials.",
       "startTime": "2026-12-31T10:00:00",
