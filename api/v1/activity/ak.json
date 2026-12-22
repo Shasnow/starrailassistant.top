@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-02",
-  "versionName": "星星不愿入睡",
-  "startTime": "2026-12-02T12:00:00",
-  "endTime": "2026-12-23T03:59:59",
-  "cover": "",
+  "version": "2026-12-16",
+  "versionName": "未许之地 限时复刻",
+  "startTime": "2026-12-16T04:00:00",
+  "endTime": "2026-12-30T03:59:59",
+  "cover": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg",
   "activities": [
     {
       "name": "SideStory「星星不愿入睡」限时活动",
@@ -12,6 +12,30 @@
       "startTime": "2026-12-02T12:00:00",
       "endTime": "2026-12-23T03:59:59",
       "cover": ""
+    },
+    {
+      "name": "SideStory「未许之地」限时复刻（活动关卡）",
+      "kind": "SideStory",
+      "description": "轻量化复刻活动关卡「天空生活展会」&「逃离哥伦比亚」于12月16日 04:00 - 12月26日 03:59开放，通关主线1-10解锁。关卡关闭后活动商店【平流层售楼处】仍开放至12月30日 03:59。",
+      "startTime": "2026-12-16T04:00:00",
+      "endTime": "2026-12-26T03:59:59",
+      "cover": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
+    },
+    {
+      "name": "SideStory「未许之地」限时复刻",
+      "kind": "SideStory",
+      "description": "轻量化复刻，通关主线1-10解锁。活动关卡「天空生活展会」&「逃离哥伦比亚」于12月16日 04:00 - 12月26日 03:59开放，玩家可通过活动关卡作战、【浮空舱检修单】及活动商店【平流层售楼处】（开放至12月30日 03:59）获取活动干员天空盒、家具与养成素材等奖励。活动结束后关卡于12月30日 04:00常驻至【曲谱】。",
+      "startTime": "2026-12-16T04:00:00",
+      "endTime": "2026-12-30T03:59:59",
+      "cover": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
+    },
+    {
+      "name": "跨年纪念限时签到活动",
+      "kind": "签到活动",
+      "description": "活动期间内，玩家累计签到7日可获得纪念家具【“欢庆时分”气球】、应急理智浓缩液、合成玉、模组数据块等活动奖励。",
+      "startTime": "2026-12-30T04:00:00",
+      "endTime": "2027-01-09T03:59:59",
+      "cover": "https://web.hycdn.cn/upload/image/20261218/a934683c7686100722113704bbc466fe.jpg"
     }
   ]
 }
