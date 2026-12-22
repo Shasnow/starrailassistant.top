@@ -1,37 +1,193 @@
 {
   "version": "2026-12",
   "versionName": "国服活动",
-  "startTime": "2026-12-17T14:00:00",
-  "endTime": "2027-02-04T14:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp",
+  "startTime": "2026-12-17T04:00:00",
+  "endTime": "2027-02-04T04:00:59",
+  "cover": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp",
   "activities": [
     {
+      "name": "【悬赏通缉、日程】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-17T04:00:00",
+      "endTime": "2026-12-24T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+    },
+    {
+      "name": "总力战：【耶索德 • 街区战】",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2026-12-17T14:00:00",
+      "endTime": "2026-12-24T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b0c7cfabeda55b94098ab76b324745b80cf5f341.webp"
+    },
+    {
       "name": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
+      "kind": "活动",
       "description": "",
       "startTime": "2026-12-17T14:00:00",
       "endTime": "2026-12-31T14:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/7bfa7f8cde1d23f48577fa7acb6f035aab7b7a67.webp"
     },
     {
+      "name": "无限制决战：【提翡瑞 • 弹力装甲】",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2026-12-18T14:00:00",
+      "endTime": "2027-01-06T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/3cef8b4354bd647a2113aacdfd8111bd6299520e.webp"
+    },
+    {
+      "name": "【学院交流会】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-24T04:00:00",
+      "endTime": "2026-12-31T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "name": "综合战术测试：【防御测试 • 弹力装甲】",
+      "kind": "战术测试",
+      "description": "",
+      "startTime": "2026-12-24T14:00:00",
+      "endTime": "2026-12-31T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/9fb03c399104f358d6768f8a66c91b1598223c77.webp"
+    },
+    {
+      "name": "【任务（普通难度）】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-31T04:00:00",
+      "endTime": "2027-01-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+    },
+    {
       "name": "复刻活动【月华梦骚】",
+      "kind": "活动",
       "description": "",
       "startTime": "2026-12-31T14:00:00",
       "endTime": "2027-01-07T14:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
+      "cover": "https://resource.starrailassistant.top/ba/activity/7acb7b26fa3c10e898664bb5d1af7cb0685ce7ab.webp"
+    },
+    {
+      "name": "大决战：【希罗尼穆斯 • 街区战】",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2026-12-31T14:00:00",
+      "endTime": "2027-01-05T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/3d747b2b5266d54b10f341f8e051f1543705ef48.webp"
+    },
+    {
+      "name": "【任务（困难难度）】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-01T04:00:00",
+      "endTime": "2027-01-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "name": "【任务（困难难度）】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-04T04:00:00",
+      "endTime": "2027-01-07T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+    },
+    {
+      "name": "【悬赏通缉、日程、学院交流会】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-07T04:00:00",
+      "endTime": "2027-01-14T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
     },
     {
       "name": "活动【冬日天空下的文艺复兴 ～关于健全文化交流的探讨～】",
+      "kind": "活动",
       "description": "",
       "startTime": "2027-01-07T14:00:00",
       "endTime": "2027-01-21T14:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/e48cfeaef32da6cf6d39ec50d4ec129cc178e6e8.webp"
     },
     {
+      "name": "无限制决战：【获刻玛 • 重装甲】",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2027-01-07T14:00:00",
+      "endTime": "2027-02-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b5e566026ae1168e531faadf39b244b4c24b14fc.webp"
+    },
+    {
+      "name": "总力战：【猫鬼黑影 • 街区战】",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2027-01-07T14:00:00",
+      "endTime": "2027-01-14T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/8224c302d3d59179adec1616f3b7af23ba24fe9f.webp"
+    },
+    {
+      "name": "【特别委托】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-14T04:00:00",
+      "endTime": "2027-01-21T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "name": "大决战：【回转FX Mk.0 • 街区战】",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2027-01-16T14:00:00",
+      "endTime": "2027-01-21T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/6d9e8e0aec30935b24e64194338406cce9bf769b.webp"
+    },
+    {
+      "name": "【悬赏通缉、日程】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-21T04:00:00",
+      "endTime": "2027-01-28T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
       "name": "复刻活动【Serenade Promenade】",
+      "kind": "活动",
       "description": "",
       "startTime": "2027-01-21T14:00:00",
       "endTime": "2027-02-04T14:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/1d67c29c81b79347be55735cc46a3a4b66894a67.webp"
+    },
+    {
+      "name": "综合战术测试：【护卫测试 • 重装甲】",
+      "kind": "战术测试",
+      "description": "",
+      "startTime": "2027-01-21T14:00:00",
+      "endTime": "2027-01-28T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/07f47fa798438dab6a352017241f382a224c3222.webp"
+    },
+    {
+      "name": "【学院交流会】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-28T04:00:00",
+      "endTime": "2027-02-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
+    },
+    {
+      "name": "【任务（普通难度）】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-28T04:00:00",
+      "endTime": "2027-02-01T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+    },
+    {
+      "name": "总力战：【霍德 • 街区战】",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2027-01-28T14:00:00",
+      "endTime": "2027-02-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp"
     }
   ]
 }
