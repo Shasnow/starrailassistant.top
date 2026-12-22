@@ -158,6 +158,7 @@ export const games: Game[] = [
       ],
       "en-US": [{ type: "html", url: "https://endfield.gryphline.com/news" }],
     },
+    updateMode: "activity",
     hasPools: true,
   },
   {

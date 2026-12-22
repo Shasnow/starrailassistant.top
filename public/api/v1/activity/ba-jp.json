@@ -1,16 +1,129 @@
 {
   "version": "2026-12",
   "versionName": "日服活动",
-  "startTime": "2026-12-09T10:00:00",
-  "endTime": "2026-12-23T10:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp",
+  "startTime": "2026-11-26T10:00:00",
+  "endTime": "2027-01-20T03:00:59",
+  "cover": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png",
   "activities": [
     {
+      "name": "制约解除决战“可库玛”举办",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2026-11-26T10:00:00",
+      "endTime": "2026-12-23T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/ca014131e80883392e2417aded5113a0992136f8.webp"
+    },
+    {
       "name": "【复刻】「魔法少女Heavy Caliber～艾拉的野心与正义的资格～」",
+      "kind": "活动",
       "description": "",
       "startTime": "2026-12-09T10:00:00",
       "endTime": "2026-12-23T10:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/e260649cbf1a82ac059abc15efbba9c012b63458.webp"
+    },
+    {
+      "name": "困难任务2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-16T03:00:00",
+      "endTime": "2026-12-23T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/05a0dd50a087a21e642b99de42ca384f992a75fe.webp"
+    },
+    {
+      "name": "大决战「街区战・KAITEN FX Mk.0」",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2026-12-16T10:00:00",
+      "endTime": "2026-12-23T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/c5d161a5a6d288aac27bc6f3b8292fcb4e62be9d.webp"
+    },
+    {
+      "name": "假想适性试验2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-22T03:00:00",
+      "endTime": "2026-12-30T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
+      "name": "指名手配2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-23T03:00:00",
+      "endTime": "2026-12-30T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
+      "name": "【活动】「ENGAGE! ～崔尼蒂森林隐藏的秘密～」",
+      "kind": "活动",
+      "description": "",
+      "startTime": "2026-12-23T10:00:00",
+      "endTime": "2027-01-06T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/d21525ec9d4923999a9f5ed306b62ec88a0a24c9.png"
+    },
+    {
+      "name": "制约解除决战「提法雷特」",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2026-12-24T10:00:00",
+      "endTime": "2027-01-20T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4cdbc93ada00624b1eb9f3c193d462b21e459f43.png"
+    },
+    {
+      "name": "普通任务2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-30T03:00:00",
+      "endTime": "2027-01-06T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
+      "name": "总力战「室内战·希罗尼姆斯」",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2026-12-30T10:00:00",
+      "endTime": "2027-01-06T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4837557bafa769cf45f76b6348f6062301a3b00a.png"
+    },
+    {
+      "name": "日程表、学园交流会2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-06T03:00:00",
+      "endTime": "2027-01-13T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
+      "name": "基沃托斯联合火力演习「护卫演习」",
+      "kind": "战术测试",
+      "description": "",
+      "startTime": "2027-01-06T10:00:00",
+      "endTime": "2027-01-13T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/fc23726bf412ef8d8e676975c877ba9c9ddbf8fc.png"
+    },
+    {
+      "name": "困难任务2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-13T03:00:00",
+      "endTime": "2027-01-20T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
+      "name": "特别依赖2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-01-13T03:00:00",
+      "endTime": "2027-01-20T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
+      "name": "大决战「市区战·比纳」",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2027-01-13T10:00:00",
+      "endTime": "2027-01-20T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png"
     }
   ]
 }

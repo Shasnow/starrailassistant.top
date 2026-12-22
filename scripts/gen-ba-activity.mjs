@@ -31,8 +31,10 @@
  *         R2_PUBLIC_BASE=   # 桶的公开访问域名（如 https://pub-xxx.r2.dev 或自定义域）
  *
  *    `.env` 已被 .gitignore 忽略。未配置时脚本照常生成 JSON，`cover` 保留原站地址并给出警告。
- * 4. 分类字段是中文：只有「活动」会开活动关，总力大决、爬塔、多倍活动、战术测试这些都不算；
- *    标题里带「战斗通行证」「网页活动」的同样不算（与 AUTO-MAS 侧口径一致）。
+ * 4. 分类字段（`activity_kind_name`）是中文：限时活动、总力大决、大决战、多倍活动、爬塔、
+ *    战术测试等都属于有时限的玩法，全部保留并原样写入 `kind`；仅按标题排除没有活动关的
+ *    「战斗通行证」「网页活动」。起止时间相同的常驻化 / 章节更新（`end_at <= begin_at`）
+ *    会被时间有效性过滤掉。
  *
  * 需要人工确认的部分：同一活动可能被拆成多条记录，脚本按标题去重并保留结束时间最晚的一条；
  * 版本字段（`version` / `versionName`）在碧蓝档案没有对应概念，用「当月 + 服务器名」占位，
@@ -59,10 +61,7 @@ const IMAGE_HEADERS = {
   'User-Agent': GAMEKEE_HEADERS['User-Agent'],
 }
 
-/** 只取「活动」；卡池、总力战、爬塔、多倍活动等分类不进活动数据 */
-const WANTED_KIND = '活动'
-
-/** 分类算「活动」但没有活动关的，按标题排除 */
+/** 排除没有活动关的条目，按标题匹配 */
 const SKIP_TITLE_KEYWORDS = ['战斗通行证', '网页活动']
 
 /** 每页 100 条、按开始时间倒序，3 页足以覆盖最近数周 */
@@ -246,13 +245,11 @@ const fetchActivities = async serverId => {
   return items
 }
 
-/** 筛出目标分类、去重并按开始时间升序，转成 SRA 的活动条目（只保留未过期的活动） */
+/** 筛出有时限的条目、去重并按开始时间升序，转成 SRA 的活动条目（只保留未过期的活动） */
 const buildActivities = (items, now) => {
   const picked = new Map()
 
   for (const item of items) {
-    if (item?.activity_kind_name !== WANTED_KIND) continue
-
     const name = (item.title ?? '').trim()
     if (!name) continue
     if (SKIP_TITLE_KEYWORDS.some(keyword => name.includes(keyword))) continue
@@ -262,12 +259,15 @@ const buildActivities = (items, now) => {
     if (!Number.isFinite(start) || !Number.isFinite(end)) continue
     if (end <= start || end <= now) continue
 
-    // 同一活动可能被拆成多条记录：「保留结束时间最晚的那条」
-    const existing = picked.get(name)
+    // 同名多倍活动会按周次拆成多条，按「标题 + 开始时间」区分不同轮次；
+    // 同一轮次若被拆成多条记录，保留结束时间最晚的那条
+    const key = `${name}|${start}`
+    const existing = picked.get(key)
     if (existing && existing.end >= end) continue
 
-    picked.set(name, {
+    picked.set(key, {
       name,
+      kind: item.activity_kind_name ?? '',
       description: (item.description ?? '').trim().replace(/\s+/g, ' ').slice(0, 200),
       startTime: toIso(start),
       endTime: toEndIso(end),

@@ -1,16 +1,57 @@
 {
   "version": "2026-12",
   "versionName": "国际服活动",
-  "startTime": "2026-12-22T10:00:00",
+  "startTime": "2026-12-09T10:00:00",
   "endTime": "2027-01-05T10:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/3252455568efaeacbcd37149aa7efeb14fe27f22.png",
+  "cover": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp",
   "activities": [
     {
+      "name": "霍刻玛(特殊装甲)",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2026-12-09T10:00:00",
+      "endTime": "2027-01-05T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f0e240cf20c88a5ff096a29adc474c60ad94387a.webp"
+    },
+    {
+      "name": "悬赏通缉2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-22T10:00:00",
+      "endTime": "2026-12-29T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/6a6e4aed04e7bbf3cd1863b26792f7f11ac200e0.webp"
+    },
+    {
+      "name": "综合战术考试(射击考试)",
+      "kind": "战术测试",
+      "description": "",
+      "startTime": "2026-12-22T10:00:00",
+      "endTime": "2026-12-29T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f88ea5fb8feef1344a4d93128dca3a578ce849a1.webp"
+    },
+    {
       "name": "夏日天空的约定 -复刻-",
+      "kind": "活动",
       "description": "",
       "startTime": "2026-12-22T10:00:00",
       "endTime": "2027-01-05T10:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/3252455568efaeacbcd37149aa7efeb14fe27f22.png"
+      "cover": "https://resource.starrailassistant.top/ba/activity/c03711f6dd0e568759155ce07a2e275363a9a025.jpg"
+    },
+    {
+      "name": "大决战 - 白&黑(城镇战)",
+      "kind": "总力大决",
+      "description": "",
+      "startTime": "2026-12-29T10:00:00",
+      "endTime": "2027-01-05T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/6e09af82c4a014f5cf5c7c08e50611f6b36c1d22.jpg"
+    },
+    {
+      "name": "特殊任务2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-29T10:00:00",
+      "endTime": "2027-01-05T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp"
     }
   ]
 }
