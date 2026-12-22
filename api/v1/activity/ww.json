@@ -1,80 +1,96 @@
 {
-  "version": "3.8",
-  "versionName": "旧梦凋零的百合",
-  "startTime": "2026-11-12T11:00:00",
-  "endTime": "2026-12-22T03:59:59",
-  "cover": "https://i0.hdslb.com/bfs/new_dyn/1369a05097b9f1d04edb3fd2d4971e311955897084.png",
+  "version": "4.0",
+  "versionName": "归于暮乡的旧痂",
+  "startTime": "2026-12-22T11:00:00",
+  "endTime": "2027-02-01T03:59:59",
+  "cover": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/images/1797782400000/ph7xmxcdlf8th9qurl-1797843041365.jpg",
   "activities": [
     {
-      "name": "第二索拉：为名之梦",
+      "name": "方块对决·命运博弈",
       "kind": "休闲活动",
-      "description": "在第二索拉体验校园生活：通过「日程安排」规划每周行程，以课程学习、课外实践、兼职工作等行动提升属性并获取收益；周末可前往不同地点自由活动、与伙伴交流解锁剧情，也可接取「特别委托」；历程中期可加入「学生理事会」或「社团联合」，校庆、考试、社团比赛、成人礼等重要事件陆续开启。不同的成长方向与选择将通向不同的「故事结局」与「相伴结局」。",
-      "startTime": "2026-11-12T11:00:00",
-      "endTime": "2026-12-21T11:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/43b0d7169ece4880836058eebdf7c1a220261111.png"
+      "description": "在方块对决·命运博弈中，使用游戏方块与对手对弈，击败强大的“挑战赛选手”可提升命运等级、获得新的方块种类与收藏品；也可向对手发起对决赢取对方持有的「旧瓶盖」。",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T11:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/535d7997779541229bd0332352a7782c20261220.jpg"
     },
     {
-      "name": "昔梦赠礼",
-      "kind": "登录活动",
-      "description": "登录游戏完成签到，领取签到奖励。",
-      "startTime": "2026-11-12T11:00:00",
-      "endTime": "2026-12-21T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/d03c6285c8aa45499c09d47c9f046ade20261111.png"
+      "name": "新联邦·启幕邀约",
+      "kind": "剧情活动",
+      "description": "限时参与并推进【潮汐任务】第五章·第一幕「锈骨的挽歌」，完成对应任务可领取星声奖励，最多可获得星声*300。",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T11:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/c224c053f63e41239ce8f88227bbfca720261220.jpg"
     },
     {
-      "name": "忆旅赠礼II",
+      "name": "圆梦调音（联动返场）",
       "kind": "唤取活动",
-      "description": "活动期间，参与【角色忆旅唤取】可累计次数，累计次数达到一定数量时可领取对应的奖励。本次【忆旅赠礼】活动的进度与过往版本彼此独立。",
-      "startTime": "2026-11-12T11:00:00",
-      "endTime": "2026-12-21T11:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/ee62903f3b04469098889d32481f54fa20261111.png"
+      "description": "联动唤取返场累计活动，参与联动唤取累计次数达到一定数量可领取对应奖励；联动唤取包含「梦行于月畔」「怒烬中重燃」角色联动唤取及「蜃影」「碎骨」武器联动唤取，并继承3.4版本的累计唤取次数。",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T11:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/9fc3177d1a2145b69f8ee2a1a31b44eb20261220.jpg"
     },
     {
-      "name": "拉海洛方块·逆转",
+      "name": "旷野赠礼",
+      "kind": "登录活动",
+      "description": "七日签到活动，活动开启期间每日登录游戏即可前往活动界面领取对应天数的签到奖励。",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/92cbaedcf4b44a94bdfc3ba8491ee1cd20261220.jpg"
+    },
+    {
+      "name": "4.0终焉矩阵",
+      "kind": "版本轮换挑战",
+      "description": "在「终焉矩阵」中进行阵容搭配、选择增幅回路，完成高难度关卡挑战；以挑战周期形式更新，每个挑战周期包含若干挑战阶段。",
+      "startTime": "2026-12-29T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/3aaf13fb9dd3499489f6765d081d81c320261220.jpg"
+    },
+    {
+      "name": "昔影寻踪",
       "kind": "休闲活动",
-      "description": "拖动方块放到游戏区，填满行或列即可消除方块并获得积分；每组关卡包含简单和困难两个难度，完成简单难度后解锁困难难度。活动新增方块旋转功能，拖动时可旋转方块调整摆放方向。",
-      "startTime": "2026-11-19T04:00:00",
-      "endTime": "2026-12-03T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/62995ca9ba924711a50ecca62c56568320261111.png"
+      "description": "洛瑟每天发送两份委托，参考照片在地图上猜测拍摄位置，猜测越近得分越高；满分后解锁拍摄点，需实地前往使用深感相机复现照片场景以完成委托。",
+      "startTime": "2026-12-31T04:00:00",
+      "endTime": "2027-01-14T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/e55d182c2dde4d5fa4e68c35ecf92b1b20261220.jpg"
     },
     {
       "name": "回音盈域",
-      "kind": "",
+      "kind": "双倍活动",
       "description": "完成「模拟领域」和「凝素领域」挑战时，可消耗【结晶波片】获取双倍奖励。",
-      "startTime": "2026-11-26T04:00:00",
-      "endTime": "2026-12-03T03:59:59",
+      "startTime": "2027-01-07T04:00:00",
+      "endTime": "2027-01-14T03:59:59",
       "cover": "https://i0.hdslb.com/bfs/new_dyn/c748978107a473b51d8d3e5cd6e0fd9e1955897084.jpg"
     },
     {
-      "name": "梦野寻奇",
+      "name": "战域交锋",
       "kind": "战斗活动",
-      "description": "可选择1个主要角色以及2个助力角色连续进行挑战，挑战分为数个【界碑】，每个【界碑】包含数个【节点】，界碑开始时可选择携带不同的梦境沉淀物。挑战过程中剩余时间不断流逝，击败敌人或进行部分战斗内操作可获取更多时间，完成挑战时剩余时间越多评价越高。",
-      "startTime": "2026-12-03T10:00:00",
-      "endTime": "2026-12-21T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/f550a9e4d98644668744ab616d1eb8cd20261111.png"
+      "description": "在【战域交锋】中，角色与隧铠对敌人造成伤害后可分别获得【同步率】，双方进度条填满后整体同步率等级提升，不同等级提供不同增益效果。",
+      "startTime": "2027-01-14T10:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/8e34ecf72f32427f971a297377c0789d20261220.jpg"
     },
     {
-      "name": "呜呜企划·整备",
-      "kind": "限时委托活动",
-      "description": "活动期间，每天通过完成活动目标可获得一定数目的鸣鸣邮币；每次消耗一枚鸣鸣邮币，可随机获赠一份「助鸣为乐」特别邮递。",
-      "startTime": "2026-12-03T10:00:00",
-      "endTime": "2026-12-17T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/e18f8cafaab7430383a60b1e90162a4a20261111.png"
-    },
-    {
-      "name": "风之所向",
+      "name": "壳中之梦",
       "kind": "登录活动",
-      "description": "限时签到活动。活动期间每日服务器时间04:00登录游戏即可累计登录天数，累计达到指定天数后可领取对应的签到奖励。",
-      "startTime": "2026-12-03T10:00:00",
-      "endTime": "2026-12-21T03:59:59",
-      "cover": ""
+      "description": "限时签到活动，活动开启期间每日登录游戏即可前往活动界面领取对应天数的签到奖励。",
+      "startTime": "2027-01-14T10:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/314c102660454e25865cc56b89374cb820261220.jpg"
+    },
+    {
+      "name": "踏潮探历·布法罗山脉",
+      "kind": "探索委托",
+      "description": "活动期间每天完成活动目标可获得【探历札记】，每次消耗一枚可在活动中随机获赠一份补给奖励。",
+      "startTime": "2027-01-21T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/6c68eade644240318221a2f7cdce068e20261220.jpg"
     },
     {
       "name": "声弦涤荡",
-      "kind": "",
+      "kind": "双倍活动",
       "description": "完成「无音清剿」挑战时，可消耗【结晶波片】获取双倍奖励。",
-      "startTime": "2026-12-14T04:00:00",
-      "endTime": "2026-12-21T03:59:59",
+      "startTime": "2027-01-25T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
       "cover": "https://i0.hdslb.com/bfs/new_dyn/d28121ede1d524963a69bd0687731d3a1955897084.jpg"
     }
   ]
