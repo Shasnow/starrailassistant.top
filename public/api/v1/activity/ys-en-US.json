@@ -6,6 +6,13 @@
   "cover": "https://fastcdn.hoyoverse.com/content-v2/hk4e/168359/9782eb1707a6df42020eee53767bd839_3292506167109247739.jpg",
   "activities": [
     {
+      "name": "\"The Hunt Begins!\"",
+      "description": "Progress through the Archon Quest \"Everwinter Without Mercy\" to invite \"Swift-Striding Hound\" Alyosha (Electro). You can only invite him once while progressing the quest, and the event page closes after inviting. If not yet completed, the event page remains available throughout Version 7.x and closes when 7.x ends, though you can still invite him while progressing the quest.",
+      "startTime": "2026-08-10T05:00:00",
+      "endTime": "2027-07-14T00:00:00",
+      "cover": "https://sdk.hoyoverse.com/upload/ann/2026/08/04/b3796a5a4a1e25f5d4b98bbf5281adf7_3639628316288962447_transformed.jpg"
+    },
+    {
       "name": "To Temper Thyself and Journey Far",
       "description": "Sixth edition of the Battle Pass growth system, containing character development materials, rewards, and a self-selected 5-star constellation gift.",
       "startTime": "2026-11-02T04:00:00",

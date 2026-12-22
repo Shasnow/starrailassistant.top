@@ -6,6 +6,13 @@
   "cover": "https://fastcdn.mihoyo.com/content-v2/hk4e/168367/de730646b399bf0f7b094d0f91fbbe1d_647734103146660533.jpg",
   "activities": [
     {
+      "name": "「狩猎开始！」",
+      "description": "在推进魔神任务「无神怜爱的雪国」的过程中可邀请「疾掠弋缇·阿罗夏(雷)」，仅可邀请一次，完成邀请后活动页面关闭；未完成邀请时活动页面在7.x版本内持续开放，7.x结束后关闭但仍可在任务中邀请。",
+      "startTime": "2026-08-10T05:00:00",
+      "endTime": "2027-07-14T00:00:00",
+      "cover": "https://sdk.hoyoverse.com/upload/ann/2026/08/04/3b43c2a21d48f43613de022479923566_5437277358768023274_transformed.jpg"
+    },
+    {
       "name": "砺行修远（第六期）",
       "description": "纪行/成长系统第六期，含养成材料及奖励与自选五星命座馈赠。",
       "startTime": "2026-11-02T04:00:00",
