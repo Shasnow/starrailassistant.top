@@ -1,72 +1,88 @@
 {
-  "version": "3.8",
-  "versionName": "Lilies in a Dying Dream",
-  "startTime": "2026-11-12T11:00:00",
-  "endTime": "2026-12-22T03:59:59",
-  "cover": "https://i0.hdslb.com/bfs/new_dyn/1369a05097b9f1d04edb3fd2d4971e311955897084.png",
+  "version": "4.0",
+  "versionName": "Homebound, Into Twilight, Scars and All",
+  "startTime": "2026-12-22T11:00:00",
+  "endTime": "2027-02-01T03:59:59",
+  "cover": "https://hw-media-cdn-mingchao.kurogame.com/object/1797782400000/avvf7dgk7piirhdooz-1797860077813.jpg",
   "activities": [
     {
-      "name": "Second Solaris: Dreams Untold",
+      "name": "Square Up: Game of Fate",
       "kind": "Leisure Event",
-      "description": "Leisure event. Live a campus life in the Second Solaris: plan each week's schedule, take classes, do extracurricular work and part-time jobs to raise your stats, spend weekends with companions to unlock their stories, and choose a student council or club union path. Different choices lead to different story and companion endings.",
-      "startTime": "2026-11-12T11:00:00",
-      "endTime": "2026-12-21T11:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/43b0d7169ece4880836058eebdf7c1a220261111.png"
+      "description": "A board game popular around Sierra Buffalo. Play blocks against your opponent, defeat tough challengers to raise your Fate level and earn new block types and collectibles, or challenge rivals to take their Old Bottle Caps.",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T11:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/535d7997779541229bd0332352a7782c20261220.jpg"
     },
     {
-      "name": "Lament of the Past",
+      "name": "New Federation: An Invitation",
+      "kind": "Story Event",
+      "description": "Limited-time event. Progress through Main Quest Chapter V Act I 'Rustbone's Plaint' during the event and complete the required tasks to win up to Astrite x300.",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T11:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/c224c053f63e41239ce8f88227bbfca720261220.jpg"
+    },
+    {
+      "name": "Gifts of Wilderness",
       "kind": "Login Event",
-      "description": "Log in and check in during the event to claim the login rewards.",
-      "startTime": "2026-11-12T11:00:00",
-      "endTime": "2026-12-21T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/d03c6285c8aa45499c09d47c9f046ade20261111.png"
+      "description": "7-Day Login Event. During the event, log in daily to claim the day's login rewards from the event page.",
+      "startTime": "2026-12-22T11:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/92cbaedcf4b44a94bdfc3ba8491ee1cd20261220.jpg"
     },
     {
-      "name": "Laelaro Cubes: Reverse",
+      "name": "Endstate Matrix (Cycle 3)",
+      "kind": "Rotating Challenge",
+      "description": "Assemble your lineup, pick Augment Circuits, and clear tough stages in Endstate Matrix. It refreshes in cycles, each containing several challenge phases. This is the 3rd cycle (Versions 4.0-4.4).",
+      "startTime": "2026-12-29T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/3aaf13fb9dd3499489f6765d081d81c320261220.jpg"
+    },
+    {
+      "name": "Traces of the Past",
       "kind": "Leisure Event",
-      "description": "Drag blocks onto the play area and fill rows or columns to clear them and earn points. Each stage group has Easy and Hard difficulties. A block rotation feature is newly added during the event.",
-      "startTime": "2026-11-19T04:00:00",
-      "endTime": "2026-12-03T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/62995ca9ba924711a50ecca62c56568320261111.png"
+      "description": "A leisure photo-hunting event. Use the provided photos to guess their shooting spots on the map, then travel there and recreate the scene with the Deep-Sensing Camera to complete commissions.",
+      "startTime": "2026-12-31T04:00:00",
+      "endTime": "2027-01-14T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/e55d182c2dde4d5fa4e68c35ecf92b1b20261220.jpg"
     },
     {
       "name": "Echoing Realm",
       "kind": "",
       "description": "During the event, consume Waveplates in Simulation Challenge and Forgery Challenge to claim double rewards.",
-      "startTime": "2026-11-26T04:00:00",
-      "endTime": "2026-12-03T03:59:59",
+      "startTime": "2027-01-07T04:00:00",
+      "endTime": "2027-01-14T03:59:59",
       "cover": "https://i0.hdslb.com/bfs/new_dyn/c748978107a473b51d8d3e5cd6e0fd9e1955897084.jpg"
     },
     {
-      "name": "Dreamscape Odyssey",
+      "name": "Sync Simulation",
       "kind": "Combat Event",
-      "description": "Pick one main character and two support characters for consecutive challenges split into Boundary Stones and Nodes, choosing dream sediment at the start of each Boundary Stone. Remaining time keeps draining as the challenge goes on; defeating enemies and certain combat actions grant more time, and the more time left at the end, the higher the rating.",
-      "startTime": "2026-12-03T10:00:00",
-      "endTime": "2026-12-21T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/f550a9e4d98644668744ab616d1eb8cd20261111.png"
+      "description": "In Sync Simulation, Resonators and the Mechsuit build Sync Rate by dealing DMG. Filling both gauges raises the overall Sync Level, and higher levels grant different buffs to help clear challenges.",
+      "startTime": "2027-01-14T10:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/8e34ecf72f32427f971a297377c0789d20261220.jpg"
     },
     {
-      "name": "Wuthering Exploration: Maintenance",
-      "kind": "Limited-Time Commission Event",
-      "description": "During the event, complete daily objectives to earn WuWu Mail Coins; spend one coin to randomly receive a special delivery.",
-      "startTime": "2026-12-03T10:00:00",
-      "endTime": "2026-12-17T03:59:59",
-      "cover": "https://prod-alicdn-community.kurobbs.com/forum/e18f8cafaab7430383a60b1e90162a4a20261111.png"
-    },
-    {
-      "name": "Where the Wind Leads",
+      "name": "Dream in the Shell",
       "kind": "Login Event",
-      "description": "Limited-Time Login Event. Log in after 04:00 (server time) each day during the event to accumulate login days and claim the rewards for the required total days.",
-      "startTime": "2026-12-03T10:00:00",
-      "endTime": "2026-12-21T03:59:59",
-      "cover": ""
+      "description": "Limited-Time Login Event. During the event, log in daily to claim the day's login rewards from the event page.",
+      "startTime": "2027-01-14T10:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/314c102660454e25865cc56b89374cb820261220.jpg"
+    },
+    {
+      "name": "Beyond the Waves: Sierra Buffalo",
+      "kind": "Featured Exploration Event",
+      "description": "During the event, complete daily event tasks to obtain Adventure Logs. Spend one Adventure Log to receive a random supply reward.",
+      "startTime": "2027-01-21T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://prod-alicdn-community.kurobbs.com/forum/6c68eade644240318221a2f7cdce068e20261220.jpg"
     },
     {
       "name": "Chord Cleansing",
       "kind": "",
       "description": "During the event, consume Waveplates in Tacet Suppression to claim double rewards.",
-      "startTime": "2026-12-14T04:00:00",
-      "endTime": "2026-12-21T03:59:59",
+      "startTime": "2027-01-25T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
       "cover": "https://i0.hdslb.com/bfs/new_dyn/d28121ede1d524963a69bd0687731d3a1955897084.jpg"
     }
   ]
