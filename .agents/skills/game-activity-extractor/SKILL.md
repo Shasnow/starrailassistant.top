@@ -140,6 +140,22 @@ The two gacha exclusions above apply to `activities` only — when the game's `h
 
 **Preserve ongoing activities from previous versions:** When updating an existing file, read that same file's current contents first. If any activity's `endTime` is after the new version's `startTime`, that activity is still ongoing and **must be kept** in the updated JSON, even if the new version introduces a replacement activity of the same type. Check per locale — each `{id}-{locale}.json` is compared against itself.
 
+#### Arknights (`ak`): Split Stage-Closing Deadlines
+
+In Arknights (`ak`), event stages often close earlier than the overall event / exchange shop (`endTime`). So downstream reminder tools (which read `activities[].endTime`) can alert players before stages close without changing the API schema:
+
+- Keep the original event entry (covering the overall event / shop period) as usual.
+- Whenever the stage closing time is earlier than the overall `endTime` and has **not yet ended**, add a separate entry named `"{original name}（活动关卡）"` with the same `kind`, `startTime`, and `cover`, and set its `endTime` to the stage closing time (if stages open in phases, use the latest stage closing time; align minute-only times to `:59`).
+- **Determine stage closing time** (explicit notice first, schedule rules as fallback/cross-check; all closing times align to `03:59:59` of the target date):
+  - Prefer the explicit stage closing time stated in the official notice (e.g., `活动关卡开启时间`).
+  - If the notice only gives the overall event/shop range, infer by CN Arknights conventions:
+    - **SideStory (rerun, ~14d total)**: stages 10d, shop +4d → `endTime - 4d`
+    - **SideStory (standard debut, ~21d total)**: stages 14d, shop +7d → `endTime - 7d`
+    - **SideStory (celebration debut, ~28d total)**: stages 21d, shop +7d → `endTime - 7d` (note: if the notice body only lists the 21d stage window as the event time, do not subtract 7d again)
+    - **故事集 (debut, ~10d total)**: stages 7d, shop +3d → `endTime - 3d`
+    - **危机合约 / 引航者试炼**: stages normally end with the event — no split needed
+    - **矢量突破**: milestone exchange often lasts 1–3d longer; split only when an explicit stage closing time is stated, do not guess otherwise
+
 #### Pool Data (only when the game's `hasPools` is `true`)
 
 First read the game entry in `src/data/games.ts`: if `hasPools` is absent or `false`, **skip this entire subsection** — the output file contains no pool data. When it is `true`, collect gacha pools **in addition to** activities and write them into the **same output file** under a top-level `pools` array:
