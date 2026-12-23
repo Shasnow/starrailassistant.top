@@ -1,72 +1,16 @@
 {
-  "version": "4.7",
-  "versionName": "Now, Lay Laughter to All Stars",
-  "startTime": "2026-11-11T11:00:00",
-  "endTime": "2026-12-23T06:00:00",
-  "cover": "",
+  "version": "4.8",
+  "versionName": "Traveler from the Film Reel",
+  "startTime": "2026-12-23T11:00:00",
+  "endTime": "2027-02-01T06:00:00",
+  "cover": "https://fastcdn.hoyoverse.com/content-v2/hkrpg/168353/deb7a437f6f1d3a4e39b1bb33e705f26_4802505932743410605.jpg",
   "activities": [
-    {
-      "name": "Grab Your Opening Gifts",
-      "description": "Let the show begin! Aha brought a ton of great gifts! \"Affinitive Starveil\" lets you pick one Affinitive Eidolon for Acheron, Dan Heng • Imbibitor Lunae, or Jing Yuan; \"Magic Invitation\" grants one of those characters plus upgrade materials to instantly reach Lv. 60; \"Stellar Companions\" grants Golden Companion Spirit ×1; \"Aha Reckons You Need This\" offers Star Rail Special Pass ×20 through cumulative check-in; plus the outfit \"Yellow-Purple Style,\" headwear \"Elation Proxy,\" and the custom Relic item \"Asat Pramad's Gift.\" Requirement: Trailblaze Level ≥ 4.",
-      "startTime": "2026-11-11T11:00:00",
-      "endTime": "2026-12-23T05:59:59",
-      "cover": ""
-    },
-    {
-      "name": "The Fluffy Movie: Overheated",
-      "description": "Leave Fluffy Across the Blue unfinished? Sorry, but the greatest and most responsible comic artist, Blurry_QR_Colt, could never do such a thing. In fact, she's even going to draw a gourmet story version! She has left behind an inheritance waiting to be claimed. To get your hands on it, you'll have to first finish this masterpiece. However, \"drawing\" comics isn't as simple as you think... Requirement: Trailblaze Level ≥ 21.",
-      "startTime": "2026-11-11T11:00:00",
-      "endTime": "2026-12-23T03:59:59",
-      "cover": ""
-    },
-    {
-      "name": "Interastral Peace Gala: Road to Fame",
-      "description": "Want to become the star of the show? Step onto the stage, take down your rivals, and win cheers and applause with your brilliance! Requirement: Trailblaze Level ≥ 21.",
-      "startTime": "2026-11-11T11:00:00",
-      "endTime": "2026-12-23T03:59:59",
-      "cover": ""
-    },
-    {
-      "name": "Relic Recon",
-      "description": "A mysterious collection vault in the Herta Space Station has opened its doors to you, filled with countless chests containing wondrous items. If you could get your hands on a special access card... Requirement: Trailblaze Level ≥ 21.",
-      "startTime": "2026-11-11T11:00:00",
-      "endTime": "2026-12-23T03:59:59",
-      "cover": ""
-    },
-    {
-      "name": "Anomaly Arbitration: Hidden Stage",
-      "description": "High-difficulty challenge gameplay updated with the version, rewarding Lone Stardust, Interference Keys, Self-Modeling Resin, and limited-time avatar frames.",
-      "startTime": "2026-11-11T11:00:00",
-      "endTime": "2026-12-23T05:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/0869ac215b041b4bbab8197c9c44cef71340190821.jpg"
-    },
-    {
-      "name": "Apocalyptic Shadow: Dominance of Oblivion",
-      "description": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispel control debuffs for all ally targets, advance their actions, and make Aha immediately gain an extra turn (this turn counts as a fixed 10 Punchline). Increases Ultimate DMG taken by all enemy targets by 25% and Elation DMG by 15%.",
-      "startTime": "2026-10-05T04:00:00",
-      "endTime": "2026-11-16T03:59:59",
-      "cover": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
-    },
     {
       "name": "Apocalyptic Shadow: Navigator's Netherveil",
       "description": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispel control debuffs for all ally targets and activate their Ultimates. Increases Skill DMG taken by all enemy targets by 25% and increases Elation DMG by 15%.",
       "startTime": "2026-11-16T04:00:00",
       "endTime": "2026-12-28T03:59:59",
       "cover": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
-    },
-    {
-      "name": "Pure Fiction: Imagined Words",
-      "description": "When an ally target applies a debuff to an enemy target, allies additionally accumulate 1 Grit Value. This effect can trigger up to 10 times per enemy target.",
-      "startTime": "2026-10-19T04:00:00",
-      "endTime": "2026-11-30T03:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
-    },
-    {
-      "name": "Planar Fissure",
-      "description": "During the Planar Fissure event, obtain double rewards when claiming Immersion Rewards in the Simulated Universe or performing Ornament Extraction.",
-      "startTime": "2026-11-23T04:00:00",
-      "endTime": "2026-12-07T03:59:59",
-      "cover": "https://i0.hdslb.com/bfs/new_dyn/234306c260be1c80654431efe81c6ce81340190821.png"
     },
     {
       "name": "Pure Fiction: Fiction Made Truth",
@@ -76,17 +20,73 @@
       "cover": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
     },
     {
-      "name": "Memory of Chaos: Survival of the Fittest",
-      "description": "Allies gain 5 Punchline when using their Ultimate. At the start of each Cycle, make Aha immediately gain an extra turn that counts as a fixed 20 Punchline and does not consume Punchline.",
-      "startTime": "2026-11-02T04:00:00",
-      "endTime": "2026-12-14T03:59:59",
-      "cover": ""
-    },
-    {
       "name": "Memory of Chaos: Echo of Darkness",
       "description": "Increases Basic ATK DMG dealt by all ally targets by 50%. After an ally character uses their Basic ATK, adds 1 Hit Per Action to \"Memory Turbulence,\" up to a maximum of 15 hits. At the start of each Cycle, \"Memory Turbulence\" deals 1 instance of True DMG to a random enemy target with each Hit Per Action.",
       "startTime": "2026-12-14T04:00:00",
       "endTime": "2027-01-25T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Intersecting Melodies",
+      "description": "During the event, Trailblazers can log in to the game to claim the limited 5-star collaboration character Astra Yao (Harmony: Quantum) ×1 and materials to build her to Lv. 60.",
+      "startTime": "2026-12-23T11:00:00",
+      "endTime": "2027-04-26T06:00:00",
+      "cover": ""
+    },
+    {
+      "name": "Gift of Odyssey",
+      "description": "Log in every day during the event to obtain check-in rewards. Trailblazers can claim Star Rail Special Pass ×10 and the collaboration pet \"Eous\" after checking in for 7 days!",
+      "startTime": "2026-12-23T11:00:00",
+      "endTime": "2027-01-31T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "\"En-nah\" Arcadia Symphony!",
+      "description": "Accept a commission from Astra Yao, command the Bangboo to fight out-of-control wispae, and find lost friends! The collaboration event will unfold as the story progresses in the Trailblaze Continuance \"Planarcadia Reverie.\"",
+      "startTime": "2026-12-23T11:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Anomaly Arbitration: Glee and Gloom",
+      "description": "Anomaly Arbitration's high-difficulty game mode will be updated with the coming version, and players can play it to earn rewards including Lone Stardust, Interference Keys, Self-Modeling Resin, and limited-time avatar frames. This Period's Theme: \"Anomaly Arbitration: Glee and Gloom\".",
+      "startTime": "2026-12-23T11:00:00",
+      "endTime": "2027-02-01T05:59:59",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/0869ac215b041b4bbab8197c9c44cef71340190821.jpg"
+    },
+    {
+      "name": "Apocalyptic Shadow: Militant Celestial",
+      "description": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispel control debuffs for all ally targets and advance their actions. Basic ATK DMG taken by all enemy targets increases by 25% and Elation DMG increases by 15%.",
+      "startTime": "2026-12-28T04:00:00",
+      "endTime": "2027-02-08T03:59:59",
+      "cover": "https://i0.hdslb.com/bfs/article/839c3f2ba8ffc2b63b4cd209f8f989041340190821.jpg"
+    },
+    {
+      "name": "Pure Fiction: Painted Mortal Realm",
+      "description": "After allies use Basic ATK or Ultimate to attack enemy targets, every enemy target hit additionally accumulates 3 Grit Value for allies.",
+      "startTime": "2027-01-11T04:00:00",
+      "endTime": "2027-02-22T03:59:59",
+      "cover": "https://i0.hdslb.com/bfs/new_dyn/13e21e998566cef8e41f4ae287c17fc11340190821.jpg"
+    },
+    {
+      "name": "Containment Starts With a Roll",
+      "description": "Numerous items have vanished from the ASC Center, and the culprit is actually an ordinary-looking cardboard box? Rely on your masterful dice skills to complete the containment assignment!",
+      "startTime": "2027-01-13T12:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Ready to Move Out",
+      "description": "The door to a new world slowly opens... Challenge designated stages for a limited time to get early access to some Version 5.0 Relics and character building materials. Gear up to face the challenges ahead. You can also claim an extra Trailblaze Power ×120 daily!",
+      "startTime": "2027-01-20T20:30:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Memory of Chaos: Lotus of Afterlife",
+      "description": "When enemy targets are Weakness Broken, adds 1 hit to Memory Turbulence's Hits Per Action. If the target is an Elite enemy or higher, then additionally adds 1 hit, stacking up to 15 hits. At the start of every Cycle, every Memory Turbulence hit will deal a set amount of DMG to a random enemy target 1 time.",
+      "startTime": "2027-01-25T04:00:00",
+      "endTime": "2027-03-08T03:59:59",
       "cover": ""
     }
   ]
