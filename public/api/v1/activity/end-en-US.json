@@ -46,14 +46,6 @@
       "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_wonder_build.png"
     },
     {
-      "name": "[Monument Revealed: Tyranny] Challenge Event",
-      "kind": "Challenge Event",
-      "description": "",
-      "startTime": "2026-12-02T12:00:00",
-      "endTime": "2026-12-23T03:59:59",
-      "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_highdifficulty_v1d7.png"
-    },
-    {
       "name": "[Lucky Carrot's Games of Wonder] Fun Event",
       "kind": "Fun Event",
       "description": "After our \"Lucky Carrot\" has traveled far and wide, all sorts of wondrous toys and thrilling games have been bundled up by this diligent operator — just waiting for you to come and play!",

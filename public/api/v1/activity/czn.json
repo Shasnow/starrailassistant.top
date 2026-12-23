@@ -1,89 +1,57 @@
 {
-  "version": "2026-12-02",
-  "versionName": "凝结于雪上的约定·第3章",
-  "startTime": "2026-12-02T13:00:00",
-  "endTime": "2026-12-23T13:00:00",
-  "cover": "https://vasd-cms.qq.com/vasd-cms/ee57a83c423151259fffcaf375147fe03546720799557898_jpg_b1ad8b6506.avif",
+  "version": "2026-12-23",
+  "versionName": "关于不朽的假说",
+  "startTime": "2026-12-23T13:00:00",
+  "endTime": "2027-01-13T13:00:00",
+  "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/20261222_d6d8bc58_微信图片_20261222112931_7308_112.jpg",
   "activities": [
     {
-      "name": "奇幻梦境乐园",
-      "kind": "",
-      "description": "建设游乐园经营玩法，官网公告",
-      "startTime": "2026-10-21T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1021版本公告/20261020_f4d87f07_19.jpg"
-    },
-    {
-      "name": "「今日晴，宜开工」",
-      "kind": "限时活动",
-      "description": "奇幻梦境乐园秩序管理活动，成为主角露滴管理乐园中发生的各类事件与事故。共9个关卡（普通/困难），通关全部关卡后可体验无限模式，获得【星星】与【全能管理套件】可用于升级管理工具。",
-      "startTime": "2026-11-11T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1111更新公告/20261110_4f89d47d_36.png"
-    },
-    {
-      "name": "大龟裂下半期",
-      "kind": "版本轮换挑战",
-      "description": "「凝结于雪上的约定」赛季大龟裂下半期开放，进入大厅时可领取上半期排名奖励；下半期开放至 12/23 维护开始前。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_2967fd3d_1.png"
-    },
-    {
-      "name": "「思念彼端的春日」",
+      "name": "「等待终将到来之日」",
       "kind": "剧情活动",
-      "description": "回顾舰长曾遗忘的与达莉安之间的回忆，并一起查看当年达莉安在「UNISTA」留下的帖子。看完故事、帖子与结局后可获得活动专用贴纸【重逢的达莉安】。舰长等级35解锁。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_2d3f83a4_21.png"
+      "description": "新年纪念活动，通关每日开放的事件节点即可获得通关奖励和心仪战员的贺年卡。",
+      "startTime": "2026-12-23T13:00:00",
+      "endTime": "2027-01-13T13:00:00",
+      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_001f9bb3_34.png"
     },
     {
-      "name": "「紧急营救协议」",
-      "kind": "签到活动",
-      "description": "每日02:00（服务器时间）刷新，每天签到一次即可领取对应天数的奖励，累计签到7天可获得营救锚共10个。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T02:00:00",
-      "cover": ""
+      "name": "「艾瑟娅的料理课堂」",
+      "kind": "限时活动",
+      "description": "卡厄思研究员「艾瑟娅」开设的料理课堂，每天公开一道新料理并解锁相关「艾瑟娅」过往故事；完成当日任务可获得奖励，读完全部故事可获活动贴纸「懂行之人知其味」。",
+      "startTime": "2026-12-23T13:00:00",
+      "endTime": "2027-01-13T13:00:00",
+      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_6c1ea381_36.png"
     },
     {
-      "name": "联合作战：核心破坏 BETA",
-      "kind": "挑战活动",
-      "description": "两名领航者合力游玩的多人玩法，依次经过战斗区域与安全区域直至首领战斗，共8个区域。完成作战可获得「每周作战点数」，并可在作战日志领取奖励。舰长等级20解锁。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_7ed76cc9_15.png"
+      "name": "「特别战术训练200%」",
+      "kind": "限时活动",
+      "description": "活动期间可获得双倍成长货币，最多可累计36次领取双倍战斗训练奖励，每日参与次数不限。",
+      "startTime": "2026-12-23T13:00:00",
+      "endTime": "2026-12-30T02:00:00",
+      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_60997b27_38.png"
     },
     {
-      "name": "「达莉安」营救概率提升",
-      "kind": "",
-      "description": "全新主战员「达莉安」概率提升营救，结束后加入常驻主战员营救。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_44339603_6.jpg"
-    },
-    {
-      "name": "「艾德琳」营救概率提升",
-      "kind": "",
-      "description": "全新辅战员「艾德琳」概率提升营救，将在下一次辅战员概率提升开始时加入常驻辅战员营救。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_3dd5e231_12.png"
-    },
-    {
-      "name": "虚拟战术模拟「达莉安」",
-      "kind": "",
-      "description": "在「达莉安」营救概率提升期间，可使用包含体验主战员的固定存储数据进行体验关卡。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-23T13:00:00",
+      "name": "虚拟战术模拟「艾瑟娅」",
+      "kind": "体验活动",
+      "description": "主战员「艾瑟娅」概率提升期间，可通过虚拟战术模拟活动，使用包含体验主战员的固定存储数据挑战体验关卡。",
+      "startTime": "2026-12-23T13:00:00",
+      "endTime": "2027-01-13T13:00:00",
       "cover": ""
     },
     {
       "name": "超时空流域 — 次元的黄昏",
       "kind": "挑战活动",
-      "description": "「超时空流域—次元的黄昏」全新开放第1流域至第8流域，本赛季由21天延长至26天，仅本赛季奖励上调。",
-      "startTime": "2026-12-02T13:00:00",
-      "endTime": "2026-12-28T02:00:00",
-      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1201公告/20261201_26bd76e1_19.png"
+      "description": "全新开放第1至第8流域，周期调整为2周，星星收集第25、26阶段奖励将加入水晶。",
+      "startTime": "2026-12-28T02:00:00",
+      "endTime": "2027-01-11T02:00:00",
+      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_3baeb1ea_32.png"
+    },
+    {
+      "name": "「全力战」新赛季",
+      "kind": "挑战活动",
+      "description": "3名首领对应3支队伍挑战，同一主战员不可重复编入不同队伍；周期调整为4周，奖励相应调整。",
+      "startTime": "2027-01-04T02:00:00",
+      "endTime": "2027-02-01T02:00:00",
+      "cover": "https://vasd-cms.qq.com/vasd-cms/media/czn/1223公告/20261222_961c0d57_31.png"
     }
   ]
 }
