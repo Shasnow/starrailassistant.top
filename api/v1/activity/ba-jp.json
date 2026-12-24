@@ -1,18 +1,10 @@
 {
   "version": "2026-12",
   "versionName": "日服活动",
-  "startTime": "2026-12-22T03:00:00",
+  "startTime": "2026-12-23T03:00:00",
   "endTime": "2027-01-20T03:00:59",
   "cover": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png",
   "activities": [
-    {
-      "name": "假想适性试验2倍",
-      "kind": "多倍活动",
-      "description": "",
-      "startTime": "2026-12-22T03:00:00",
-      "endTime": "2026-12-30T03:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
-    },
     {
       "name": "指名手配2倍",
       "kind": "多倍活动",
@@ -54,6 +46,14 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/4837557bafa769cf45f76b6348f6062301a3b00a.png"
     },
     {
+      "name": "假想适性试验2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-30T10:00:00",
+      "endTime": "2027-01-06T10:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
+    },
+    {
       "name": "日程表、学园交流会2倍",
       "kind": "多倍活动",
       "description": "",
@@ -70,7 +70,7 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/fc23726bf412ef8d8e676975c877ba9c9ddbf8fc.png"
     },
     {
-      "name": "困难任务2倍",
+      "name": "特别依赖2倍",
       "kind": "多倍活动",
       "description": "",
       "startTime": "2027-01-13T03:00:00",
@@ -78,7 +78,7 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
     },
     {
-      "name": "特别依赖2倍",
+      "name": "困难任务2倍",
       "kind": "多倍活动",
       "description": "",
       "startTime": "2027-01-13T03:00:00",
