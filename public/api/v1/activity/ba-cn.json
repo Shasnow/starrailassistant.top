@@ -1,26 +1,10 @@
 {
   "version": "2026-12",
   "versionName": "国服活动",
-  "startTime": "2026-12-17T04:00:00",
+  "startTime": "2026-12-17T14:00:00",
   "endTime": "2027-02-04T04:00:59",
   "cover": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp",
   "activities": [
-    {
-      "name": "【悬赏通缉、日程】道具掉落量2倍",
-      "kind": "多倍活动",
-      "description": "",
-      "startTime": "2026-12-17T04:00:00",
-      "endTime": "2026-12-24T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
-    },
-    {
-      "name": "总力战：【耶索德 • 街区战】",
-      "kind": "总力大决",
-      "description": "",
-      "startTime": "2026-12-17T14:00:00",
-      "endTime": "2026-12-24T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/b0c7cfabeda55b94098ab76b324745b80cf5f341.webp"
-    },
     {
       "name": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
       "kind": "活动",

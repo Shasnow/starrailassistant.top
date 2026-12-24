@@ -14,30 +14,6 @@
       "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_char_guide_sweetpie.png"
     },
     {
-      "name": "[Combat Drill] Operator Trial Event",
-      "kind": "Operator Trial Event",
-      "description": "",
-      "startTime": "2026-11-25T07:00:00",
-      "endTime": "2026-12-23T11:59:59",
-      "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_character_trial_sweetpie.png"
-    },
-    {
-      "name": "[Roaming Fields Sign-In] Limited-Time Sign-In",
-      "kind": "Limited-Time Sign-In",
-      "description": "Participate in check-ins to claim rewards including Roaming Fields Headhunting Permits ×5.",
-      "startTime": "2026-11-25T07:00:00",
-      "endTime": "2026-12-23T11:59:59",
-      "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_char_sign_sweetpie.png"
-    },
-    {
-      "name": "[Mushroom! Fungus! Fungi!] Guide Event",
-      "kind": "Guide Event",
-      "description": "Step into the long-sealed dam, a wondrous kingdom, our sweet... sweet! SWEET! world!",
-      "startTime": "2026-11-25T07:00:00",
-      "endTime": "2026-12-23T11:59:59",
-      "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_guide_dam.png"
-    },
-    {
       "name": "[Array Construction: Mending Old Wounds] Construction Event",
       "kind": "Construction Event",
       "description": "This permanent gameplay includes limited-time construction tasks; the tasks expire, but the gameplay remains available. Northern Exclusion Zone still has many branch rifts to resolve so we can return to our old home.",
@@ -70,6 +46,14 @@
       "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/bg_activity_tab_double_assault_v2.png"
     },
     {
+      "name": "[Endmin! Let's Sort the Prezzies!] Fun & Games Event",
+      "kind": "Fun Event",
+      "description": "Visit the event page to sort gift boxes on transport belts, play through different stages, and claim rich rewards.",
+      "startTime": "2026-12-23T12:00:00",
+      "endTime": "2027-01-07T05:59:59",
+      "cover": "https://web-static.hg-cdn.com/upload/image/20261217/7cd22c9b3ecbc2fb98f3a4f14792426a.png"
+    },
+    {
       "name": "[Sanity Supply] Limited-Time Event",
       "kind": "Limited-Time Event",
       "description": "",
@@ -78,16 +62,5 @@
       "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/activity/activity_tab_bg_stamina.png"
     }
   ],
-  "pools": [
-    {
-      "name": "Anvil, Backpack, Plus A Pot o'Honey",
-      "type": "Chartered Headhunting",
-      "startTime": "2026-11-25T07:00:00",
-      "endTime": "2026-12-23T11:59:59",
-      "cover": "https://data.akedata.wiki/public/images/assets/beyond/dynamicassets/gameplay/ui/sprites/charremoteicon/icon_chr_0040_sweetpie.png",
-      "upCharacters": [
-        "Sweetpie"
-      ]
-    }
-  ]
+  "pools": []
 }
