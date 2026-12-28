@@ -6,28 +6,12 @@
   "cover": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/21/YX6mnKRb.jpg",
   "activities": [
     {
-      "name": "「联合讨伐」（新一期）",
-      "kind": "挑战活动",
-      "description": "完成讨伐，累积星数，登上排行榜！本期领主为哈萨娜与终宵萤辉，根据排名可获取[星之砂]、称号[狩猎专家]奖励；排名奖励结算时间 2026/12/30 23:00 ~ 2027/01/01 02:59，领取时间至 2027/01/30 03:59。参与条件：权限等级≥21",
-      "startTime": "2026-12-01T04:00:00",
-      "endTime": "2026-12-30T22:59:59",
-      "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/26/5gG63_GS.jpg"
-    },
-    {
       "name": "「猎影合围Beta」",
       "kind": "挑战活动",
       "description": "围猎任务在此，是勇者便揭下这份委托，参与这场战斗吧！完成或协助围猎可获得4星秘纹[柠柚好奇]、[季节波形]、[星章抛光剂]、[纹章提升材料]等奖励。参与条件：权限等级≥9",
       "startTime": "2026-12-01T04:00:00",
       "endTime": "2027-01-01T03:59:59",
       "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/27/K2a4mnA7.jpg"
-    },
-    {
-      "name": "「巅峰巡回」",
-      "kind": "版本限时活动",
-      "description": "「心危擂台」全新【巅峰巡回】活动开启，体验两位神使为您准备的幻夜狂欢吧！活动期间累积积分、完成活动任务可获得[星之砂]、称号[巡回擂台王]、纹章提升材料等限时奖励！",
-      "startTime": "2026-12-18T12:00:00",
-      "endTime": "2026-12-25T10:59:59",
-      "cover": ""
     },
     {
       "name": "「雪夜对决·梦幻舞台的嫌疑人X」",
@@ -107,7 +91,15 @@
       "description": "沐光同行筑新篇，每日登录共计可领取[青空礼券]*4、[灿金闪碟]*900、[豪华礼物自选盒]*7奖励！",
       "startTime": "2026-12-29T12:00:00",
       "endTime": "2027-01-12T10:59:59",
-      "cover": ""
+      "cover": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/25/bOrE9THu.jpg"
+    },
+    {
+      "name": "「联合讨伐」",
+      "kind": "挑战活动",
+      "description": "完成讨伐，累积星数，登上排行榜！根据排名可获取[星之砂]、称号[狩猎专家]奖励！领主：味觉惊惧、暴躁的重足蟹。活动时间：2027/01/01 04:00 ~ 2027/01/30 22:59；排名奖励结算时间 2027/01/30 23:00 ~ 2027/02/01 02:59；领取时间 2027/02/01 03:00 ~ 2027/03/02 03:59。参与条件：权限等级≥21",
+      "startTime": "2027-01-01T04:00:00",
+      "endTime": "2027-01-30T22:59:59",
+      "cover": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/25/rZueegVx.jpg"
     },
     {
       "name": "「紧急悬赏」",
