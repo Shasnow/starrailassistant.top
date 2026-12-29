@@ -266,4 +266,13 @@ export const games: Game[] = [
       all: [{ type: "script", script: "scripts/fetch-ap-activity.mjs" }],
     },
   },
+  {
+    id: "sp",
+    name: { "zh-CN": "白银之城", en: "Silver Palace" },
+    locales: ["zh-CN", "en-US"],
+    defaultLocale: "zh-CN",
+    dataSources: {
+      all: [{ type: "script", script: "scripts/fetch-sp-activity.mjs" }],
+    },
+  },
 ];

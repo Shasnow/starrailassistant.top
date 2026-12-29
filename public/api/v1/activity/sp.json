@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "versionName": "焚尽灰姑娘",
+  "startTime": "2026-12-14T11:00:00",
+  "endTime": "2027-01-25T05:59:59",
+  "cover": "https://tinystatic.happyelements.cn/official/image/20261204/0405b15cc3a8e6abdd83d5f12f3fbab6.png",
+  "activities": [
+    {
+      "name": "开幕签到",
+      "kind": "限时活动",
+      "description": "活动期间，登录游戏并解锁【城中大事】功能即可参与，完成7日签到即可领取「审视弹」×10。",
+      "startTime": "2026-12-14T11:00:00",
+      "endTime": "2027-01-25T05:59:59",
+      "cover": ""
+    },
+    {
+      "name": "拾星入夜",
+      "kind": "限时活动",
+      "description": "活动期间，侦探可使用「流光之钥」在「拾星入夜」中抽取获得马匹「夜驰」、角色外观「魔法一夜」、审视弹*10、事务所名片「少女的心愿」、荣誉头衔「新衣照旧影」、画框「难忘之夜」等奖品。",
+      "startTime": "2026-12-14T11:00:00",
+      "endTime": "2027-01-25T05:59:59",
+      "cover": "https://tinystatic.happyelements.cn/official/image/20261209/63be202b09724e9da4a4a4f76bf72708.png"
+    },
+    {
+      "name": "侦探行令",
+      "kind": "限时活动",
+      "description": "「侦探行令」开启期间，侦探可通过完成「行录纪事」获得行录经验，提高「行录等级」，从而获取更丰厚的奖励。",
+      "startTime": "2026-12-14T11:00:00",
+      "endTime": "2027-02-17T03:59:59",
+      "cover": "https://tinystatic.happyelements.cn/official/image/20261209/f4440a5d3b364eaeb68ab35f8064a0fa.png"
+    },
+    {
+      "name": "短途旅行指南",
+      "kind": "限时活动",
+      "description": "活动期间，完成登录与日常目标，即可领取对应奖励。",
+      "startTime": "2026-12-31T04:00:00",
+      "endTime": "2027-01-17T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "日常筹措",
+      "kind": "限时活动",
+      "description": "活动期间，日常筹备、手法积累双倍奖励。",
+      "startTime": "2027-01-17T04:00:00",
+      "endTime": "2027-01-25T05:59:59",
+      "cover": ""
+    }
+  ]
+}
