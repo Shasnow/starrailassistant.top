@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "versionName": "Burned to Cinders",
+  "startTime": "2026-12-14T11:00:00",
+  "endTime": "2027-01-25T05:59:59",
+  "cover": "https://s.elementagames.com/official/image/20261205/5ec804bef8f84d16aad25bfac9ccfb99.jpg",
+  "activities": [
+    {
+      "name": "Opening Sign-In",
+      "kind": "Limited-Time Event",
+      "description": "During the event, log in and unlock City Events to participate, and complete the 7-day sign-in to claim Judgement Shots ×10.",
+      "startTime": "2026-12-14T11:00:00",
+      "endTime": "2027-01-25T05:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Starlight Gleaning",
+      "kind": "Limited-Time Event",
+      "description": "During the event, Detectives can use Gleamdrift Keys to draw rewards from Starlight Gleaning, including the Silverium Pegasus: Nightstride, the Night of Enchantment character outfit, Judgement Shot ×10, A Maiden's Wish S.T.A.T.S Business Card, the New Raiment, Old Reveries title, the Night Remembered Frame, and more.",
+      "startTime": "2026-12-14T11:00:00",
+      "endTime": "2027-01-25T05:59:59",
+      "cover": "https://s.elementagames.com/official/image/20261209/b028b8c8d9da499bba54017b92057b31.png"
+    },
+    {
+      "name": "Truthfinder's Warrant",
+      "kind": "Limited-Time Event",
+      "description": "While Truthfinder's Warrant is active, Detectives can complete Journal Records to earn Journal EXP, increase their Journal level, and obtain greater rewards.",
+      "startTime": "2026-12-14T11:00:00",
+      "endTime": "2027-02-17T03:59:59",
+      "cover": "https://s.elementagames.com/official/image/20261209/fb44a74540254788b04f7c0ea806dcf2.jpg"
+    },
+    {
+      "name": "Handbook to Short Jaunts",
+      "kind": "Limited-Time Event",
+      "description": "During the event, complete sign-in and daily objectives to claim corresponding rewards.",
+      "startTime": "2026-12-31T04:00:00",
+      "endTime": "2027-01-17T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "Daily Procurement",
+      "kind": "Limited-Time Event",
+      "description": "During the event, rewards from Daily Preparation and Technique Accumulation are doubled.",
+      "startTime": "2027-01-17T04:00:00",
+      "endTime": "2027-01-25T05:59:59",
+      "cover": ""
+    }
+  ]
+}

@@ -36,6 +36,8 @@ https://starrailassistant.top/api/v1
 | `bd2` | Brown Dust 2 | 棕色尘埃2 |
 | `nikke` | Goddess of Victory: Nikke | NIKKE（国际服） |
 | `hyrz` | Naruto Mobile | 火影忍者 |
+| `ap` | Azur Promilia | 蓝色星原：旅谣 |
+| `sp` | Silver Palace | 白银之城 |
 
 ## Response schema
 
