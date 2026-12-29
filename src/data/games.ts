@@ -257,4 +257,13 @@ export const games: Game[] = [
       "zh-CN": [{ type: "html", url: "https://hyrz.qq.com/web202003/newsList.html?tab=1" }],
     },
   },
+  {
+    id: "ap",
+    name: { "zh-CN": "蓝色星原：旅谣", en: "Azur Promilia" },
+    locales: ["zh-CN"],
+    defaultLocale: "zh-CN",
+    dataSources: {
+      all: [{ type: "script", script: "scripts/fetch-ap-activity.mjs" }],
+    },
+  },
 ];

@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "versionName": "星跃始动",
+  "startTime": "2026-11-26T10:00:00",
+  "endTime": "2027-01-05T03:59:59",
+  "cover": "https://l1-all-plat-server.manjuu.com/websiteManagent/png/7d4da02c/71cf717074e7ba31fbbbc2dd3213d64b/维护公告.png",
+  "activities": [
+    {
+      "name": "花会缘结之约",
+      "kind": "",
+      "description": "活动期间，星临者将协助安排涂山小玉进行法力、勇气、结缘、洞察四个属性的修行，帮助小玉化解奇遇，打败扰乱弗利斯众生之缘的幕后黑手。修行过程中，小玉将习得不同能力，这些能力将在考核日的战斗中产生不同效果。为涂山小玉选择不同的专注方向，解锁不同结局，即可获得版本特典灵子「今日风平浪静」与【秘虹晶】奖励。",
+      "startTime": "2026-11-26T10:00:00",
+      "endTime": "2027-01-05T03:59:59",
+      "cover": "https://img2-tc.tapimg.com/moment/etag/tc_1795524360594_d06d35a15d0701e6.png"
+    },
+    {
+      "name": "新露的赠礼",
+      "kind": "",
+      "description": "活动期间登录游戏，即可领取西芙莉雅装扮「幽庭浮舟」；累计登录可分别领取星临者装扮：头饰「星辉之环」、武器「星临」。",
+      "startTime": "2026-12-14T04:00:00",
+      "endTime": "2027-01-05T03:59:59",
+      "cover": "https://img2-tc.tapimg.com/moment/etag/tc_1796809534268_b41fbe0fb7e1dce5.png"
+    },
+    {
+      "name": "刃鸣！狩猎盛典！",
+      "kind": "",
+      "description": "活动期间，星临者将协助安排源千代进行居合、制敌、返技、心眼四项技能的修行，帮助源千代成功掌握「胧影」，累积出征积分，拿下大赛冠军。修行与游历过程中，千代将获得不同机缘，在狩猎时产生不同效果。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-05T03:59:59",
+      "cover": "https://img2-tc.tapimg.com/moment/etag/tc_1797431087469_bdbbe4286cc033eb.png"
+    },
+    {
+      "name": "祖灵战歌",
+      "kind": "",
+      "description": "活动期间，首次通过活动关卡即可领取【流光棱片】。通过活动关卡后可以消耗体力重复获取【流光棱片】。【流光棱片】可在「星光商店」中兑换奖励。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-05T03:59:59",
+      "cover": "https://img2-tc.tapimg.com/moment/etag/tc_1796897026534_6a1782f6307fba1c.png/_tap_ugc.jpg"
+    },
+    {
+      "name": "星芒预演 · 源千代",
+      "kind": "",
+      "description": "完成对应角色试玩，分别领取奖励。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-05T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "栗栗花的大计划",
+      "kind": "",
+      "description": "活动期间，将指定道具提交给栗栗花，即可获得【纯粹忆痕】、【纯澈的星脉结晶】、【高级星赐启辉礼盒】等奖励。",
+      "startTime": "2026-12-24T04:00:00",
+      "endTime": "2027-01-05T03:59:59",
+      "cover": "https://img2-tc.tapimg.com/moment/etag/tc_1797840002638_3ce2de23f571e6ed.png"
+    }
+  ]
+}
