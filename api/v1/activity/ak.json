@@ -1,18 +1,10 @@
 {
-  "version": "2026-12-16",
-  "versionName": "未许之地 限时复刻",
-  "startTime": "2026-12-16T04:00:00",
-  "endTime": "2026-12-30T03:59:59",
-  "cover": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg",
+  "version": "2026-12-30",
+  "versionName": "跨年纪念限时活动",
+  "startTime": "2026-12-30T04:00:00",
+  "endTime": "2027-01-09T03:59:59",
+  "cover": "https://web.hycdn.cn/upload/image/20261218/a934683c7686100722113704bbc466fe.jpg",
   "activities": [
-    {
-      "name": "SideStory「未许之地」限时复刻",
-      "kind": "SideStory",
-      "description": "轻量化复刻，通关主线1-10解锁。活动关卡「天空生活展会」&「逃离哥伦比亚」于12月16日 04:00 - 12月26日 03:59开放，玩家可通过活动关卡作战、【浮空舱检修单】及活动商店【平流层售楼处】（开放至12月30日 03:59）获取活动干员天空盒、家具与养成素材等奖励。活动结束后关卡于12月30日 04:00常驻至【曲谱】。",
-      "startTime": "2026-12-16T04:00:00",
-      "endTime": "2026-12-30T03:59:59",
-      "cover": "https://web.hycdn.cn/upload/image/20261207/400f5f0fd548ffd6d5f8b86753c4c9d5.jpg"
-    },
     {
       "name": "「玲珑心愿」纪念活动",
       "kind": "纪念活动",
