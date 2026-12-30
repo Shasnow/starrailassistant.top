@@ -1,25 +1,17 @@
 {
   "version": "2026-12",
   "versionName": "日服活动",
-  "startTime": "2026-12-23T03:00:00",
+  "startTime": "2026-12-23T10:00:00",
   "endTime": "2027-01-20T03:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png",
+  "cover": "https://resource.starrailassistant.top/ba/activity/68f759bc42febc2fbb0944007bbeb1c1db9617f6.png",
   "activities": [
-    {
-      "name": "指名手配2倍",
-      "kind": "多倍活动",
-      "description": "",
-      "startTime": "2026-12-23T03:00:00",
-      "endTime": "2026-12-30T03:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/4ffb8d13c012f28f1fa391a28e12fa5f818e06d7.png"
-    },
     {
       "name": "【活动】「ENGAGE! ～崔尼蒂森林隐藏的秘密～」",
       "kind": "活动",
       "description": "",
       "startTime": "2026-12-23T10:00:00",
       "endTime": "2027-01-06T10:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/d21525ec9d4923999a9f5ed306b62ec88a0a24c9.png"
+      "cover": "https://resource.starrailassistant.top/ba/activity/c3debe590c9e400cba0ba9f818eee6c2e8167b97.png"
     },
     {
       "name": "制约解除决战「提法雷特」",
@@ -91,7 +83,7 @@
       "description": "",
       "startTime": "2027-01-13T10:00:00",
       "endTime": "2027-01-20T03:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/7fab55068b9e0d390e7d0b21140660ebbe0a7651.png"
+      "cover": "https://resource.starrailassistant.top/ba/activity/68f759bc42febc2fbb0944007bbeb1c1db9617f6.png"
     }
   ]
 }
