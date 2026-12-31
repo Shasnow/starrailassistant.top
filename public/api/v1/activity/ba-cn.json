@@ -22,22 +22,6 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/13ab87d3dcaaf8768d404cfa17223d50f7fab76c.webp"
     },
     {
-      "name": "【学院交流会】道具掉落量2倍",
-      "kind": "多倍活动",
-      "description": "",
-      "startTime": "2026-12-24T04:00:00",
-      "endTime": "2026-12-31T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
-    },
-    {
-      "name": "综合战术测试：【防御测试 • 弹力装甲】",
-      "kind": "战术测试",
-      "description": "",
-      "startTime": "2026-12-24T14:00:00",
-      "endTime": "2026-12-31T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/9350e837733fa109011f133fb0c9b615fa357ca5.webp"
-    },
-    {
       "name": "【任务（普通难度）】道具掉落量2倍",
       "kind": "多倍活动",
       "description": "",
@@ -94,14 +78,6 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/e48cfeaef32da6cf6d39ec50d4ec129cc178e6e8.webp"
     },
     {
-      "name": "无限制决战：【获刻玛 • 重装甲】",
-      "kind": "爬塔",
-      "description": "",
-      "startTime": "2027-01-07T14:00:00",
-      "endTime": "2027-02-04T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/9ab2d26207cd9029e954372d39815f4ebbc4b4fb.webp"
-    },
-    {
       "name": "总力战：【猫鬼黑影 • 街区战】",
       "kind": "总力大决",
       "description": "",
@@ -110,12 +86,20 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/8224c302d3d59179adec1616f3b7af23ba24fe9f.webp"
     },
     {
+      "name": "无限制决战：【获刻玛 • 重装甲】",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2027-01-07T14:00:00",
+      "endTime": "2027-02-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/9ab2d26207cd9029e954372d39815f4ebbc4b4fb.webp"
+    },
+    {
       "name": "【特别委托】道具掉落量2倍",
       "kind": "多倍活动",
       "description": "",
       "startTime": "2027-01-14T04:00:00",
       "endTime": "2027-01-21T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "name": "大决战：【回转FX Mk.0 • 街区战】",
@@ -131,7 +115,7 @@
       "description": "",
       "startTime": "2027-01-21T04:00:00",
       "endTime": "2027-01-28T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "name": "复刻活动【Serenade Promenade】",
@@ -147,7 +131,7 @@
       "description": "",
       "startTime": "2027-01-21T14:00:00",
       "endTime": "2027-01-28T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/c236d6c3af888de6b1766a1cea65dd839918be81.webp"
+      "cover": "https://resource.starrailassistant.top/ba/activity/07f47fa798438dab6a352017241f382a224c3222.webp"
     },
     {
       "name": "【学院交流会】道具掉落量2倍",
@@ -163,7 +147,7 @@
       "description": "",
       "startTime": "2027-01-28T04:00:00",
       "endTime": "2027-02-01T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "name": "总力战：【霍德 • 街区战】",
