@@ -15,6 +15,31 @@ const COUNT = Number(process.argv[2] ?? 10); // 每个板块保留条数
 // 列表包含置顶帖，多取几篇再按发布时间排序。
 const FETCH_COUNT = COUNT + 5;
 
+// 解析时间：兼容已带时区偏移的字符串、纯数字（秒或毫秒）和本地时间（默认按 Asia/Shanghai 补 +08:00）。
+function parseTime(value) {
+  if (value == null) return NaN;
+  if (typeof value === "number") return value;
+  const text = String(value).trim();
+  if (/^\d+$/.test(text)) return Number(text);
+  return Date.parse(/[zZ]|[+-]\d{2}:?\d{2}$/.test(text) ? text : `${text}+08:00`);
+}
+
+// STOVE 的 create_datetime 可能是数字或字符串，单位可能是秒或毫秒，统一成毫秒。
+function stoveTime(value) {
+  const n = Number(value);
+  if (!Number.isFinite(n)) return NaN;
+  return n < 1e12 ? n * 1000 : n;
+}
+
+// 数字实体偶有越界码点，退回原文而不是抛 RangeError。
+function safeCodePoint(code, fallback) {
+  try {
+    return String.fromCodePoint(code);
+  } catch {
+    return fallback;
+  }
+}
+
 async function request(url) {
   const get = () => fetch(url, { signal: AbortSignal.timeout(20000) });
   const response = await get().catch((error) => {
@@ -41,7 +66,10 @@ function htmlToText(html) {
   return html
     .replace(/\s+/g, " ")
     .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<div [^>]*itemprop="video"[^>]*>.*?(<img\b[^>]*>)/gi, (_, img) => `[视频封面 ${mediaUrl(img)}]\n`)
+    .replace(/<div [^>]*itemprop="video"[^>]*>.*?(<img\b[^>]*>)/gi, (_, img) => {
+      const url = mediaUrl(img);
+      return url.startsWith("https://") ? `[视频封面 ${url}]\n` : "";
+    })
     .replace(/<(img|iframe)\b[^>]*>/gi, (tag, type) => {
       const url = mediaUrl(tag);
       return url.startsWith("https://") ? `[${type === "img" ? "图" : "视频"} ${url}]` : "";
@@ -51,8 +79,8 @@ function htmlToText(html) {
     .replace(/<(?:br\b|\/(?:div|p|li|h[1-6]|tr|figure)\b)[^>]*>/gi, "\n")
     .replace(/<[^>]+>/g, "")
     .replace(/\s*\t/g, "\t")
-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
-    .replace(/&#(\d+);/g, (_, num) => String.fromCodePoint(Number(num)))
+    .replace(/&#x([0-9a-f]+);/gi, (m, hex) => safeCodePoint(parseInt(hex, 16), m))
+    .replace(/&#(\d+);/g, (m, num) => safeCodePoint(Number(num), m))
     .replace(/&([a-z]+);/gi, (m, name) => NAMED_ENTITIES[name] ?? m);
 }
 
@@ -82,7 +110,8 @@ async function tapNotice(id) {
   const meta = /<script [^>]*data-hid="moment-ld-json"[^>]*>(.*?)<\/script>/s.exec(html);
   if (!meta) throw new Error(`未找到公告信息 ${url}`);
   const { headline, datePublished, url: canonical } = JSON.parse(meta[1]);
-  if (canonical !== url) throw new Error(`原帖地址与列表不符 ${url}`);
+  const canonicalId = /\/moment\/(\d+)/.exec(canonical ?? "")?.[1];
+  if (canonicalId && canonicalId !== String(id)) throw new Error(`原帖地址与列表不符 ${url}`);
   const gallery = new Set();
   for (const [, img] of html.matchAll(/<div [^>]*finder-gallery__slide[^>]*>.*?(<img\b[^>]*>)/gs)) {
     const src = mediaUrl(img);
@@ -116,11 +145,14 @@ async function fetchCN() {
       ids.add(id);
       pending.push(id);
     }
-    if (!pending.length) throw new Error(`未找到新的官方帖子 ${url}`);
+    if (!pending.length) {
+      if (page === 1) throw new Error(`未找到官方帖子 ${url}`);
+      break;
+    }
     for (let i = 0; i < pending.length && notices.length < FETCH_COUNT; i += 3) {
       const batch = await Promise.all(pending.slice(i, i + 3).map(tapNotice));
       for (const post of batch) {
-        const time = Date.parse(post.published);
+        const time = parseTime(post.published);
         if (!Number.isFinite(time)) throw new Error(`发布时间无效 ${post.url}`);
         if (!skipCNNotice(post)) notices.push(post);
       }
@@ -139,13 +171,13 @@ async function fetchBoard(board, category) {
     if (!value?.list?.length) throw new Error(`${category}列表为空 ${url}`);
     const count = seen.size;
     for (const { article_id: id, title, create_datetime: time, content } of value.list) {
-      if (!/^\d+$/.test(id) || !Number.isFinite(time)) throw new Error(`文章编号或时间无效 ${url}`);
+      if (!/^\d+$/.test(id) || !Number.isFinite(stoveTime(time))) throw new Error(`文章编号或时间无效 ${url}`);
       if (seen.has(id)) continue;
       seen.add(id);
       if (!content) throw new Error(`${category}缺少正文 ${id}`);
       notices.push({
         id, url: `https://page.onstove.com/epicseven/tw/view/${id}`,
-        title: title.trim(), published: new Date(time).toISOString(), category,
+        title: title.trim(), published: new Date(stoveTime(time)).toISOString(), category,
         body: htmlToText(content),
       });
     }
@@ -163,8 +195,18 @@ async function fetchGlobal() {
 
 async function save(game, notices) {
   const calendar = new URL(`../public/api/v1/activity/${game}.json`, import.meta.url);
-  const { activities } = JSON.parse(await readFile(calendar, "utf8"));
-  const retained = activities.filter(({ endTime }) => Date.parse(`${endTime}+08:00`) >= NOW);
+  let activities = [];
+  try {
+    ({ activities } = JSON.parse(await readFile(calendar, "utf8")));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    console.warn(`未找到活动日历 ${game}.json，retained 按空处理`);
+  }
+  // 时间解析失败时保守保留活动，避免静默丢数据。
+  const retained = activities.filter(({ endTime }) => {
+    const time = parseTime(endTime);
+    return !Number.isFinite(time) || time >= NOW;
+  });
   const dir = join(OUT_ROOT, game);
   await mkdir(dir, { recursive: true });
   const index = [];
@@ -186,11 +228,18 @@ async function save(game, notices) {
 
 async function main() {
   if (!Number.isSafeInteger(COUNT) || COUNT < 1) throw new Error("条数必须是正整数");
-  const results = await Promise.all([
+  const results = await Promise.allSettled([
     fetchCN().then((posts) => save("e7-cn", posts)),
     fetchGlobal().then((posts) => save("e7-global", posts)),
   ]);
-  console.log(results.join("\n"));
+  let failed = false;
+  const lines = results.map((result) => {
+    if (result.status === "fulfilled") return result.value;
+    failed = true;
+    return `失败: ${result.reason?.message ?? result.reason}`;
+  });
+  console.log(lines.join("\n"));
+  if (failed) process.exitCode = 1;
   console.log("\n- index.json：元数据（id/标题/发布时间/分类/原帖链接/国服帖首配图）");
   console.log("- {id}.txt：每篇正文原文（未做活动解析）");
   console.log("- retained.json：现有日历中尚未结束的活动（按新公告修订、去重）");
