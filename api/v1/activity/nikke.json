@@ -1,33 +1,73 @@
 {
-  "version": "2026-12-03",
-  "versionName": "A.C.P.U.! HO HO HOLD IT!",
-  "startTime": "2026-12-03T17:00:00",
-  "endTime": "2026-12-31T03:59:59",
-  "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20261130/13/13/9552c50a2d8f8850fa598091f63b6943.jpg",
+  "version": "2026-12-31",
+  "versionName": "女神桃乐丝新年降临",
+  "startTime": "2026-12-31T17:00:00",
+  "endTime": "2027-01-21T03:59:59",
+  "cover": "https://cdnimg-v2.gamekee.com/wiki4.0/nikke/image/23010946my70zj40.png",
   "activities": [
     {
-      "name": "【签到】COINS IN RUSH（14日）",
+      "name": "【签到】COZY ROZY X-MAS",
       "kind": "签到活动",
-      "description": "活动期间每日登录可获得奖励，累计登录14天即可获得包括高级招募券、养成材料在内的全部奖励！",
-      "startTime": "2026-12-02T04:00:00",
-      "endTime": "2026-12-23T03:59:59",
+      "description": "累计登入21天即可获得【安克：天真的女仆-毛绒兔兔】。",
+      "startTime": "2026-12-08T04:00:00",
+      "endTime": "2027-01-05T03:59:59",
       "cover": ""
     },
     {
-      "name": "【单人突击】女王001",
-      "kind": "挑战活动",
-      "description": "派出多支队伍挑战BOSS「女王001」，可获得魔方强化材料、珍藏品以及收藏品保养材料等奖励；以累计伤害量决定挑战难度排名，根据排名可获得限定边框、珠宝等奖励。",
-      "startTime": "2026-12-03T12:00:00",
-      "endTime": "2026-12-09T23:59:59",
-      "cover": ""
-    },
-    {
-      "name": "【剧情活动】A.C.P.U.! HO HO HOLD IT!",
+      "name": "剧情活动 FAIRY TALE'S END",
       "kind": "剧情活动",
-      "description": "方舟市民刚来到地面不久便遭遇寒冬与大雪，A.C.P.U. 决定改造并启用原本用于紧急行动的专用飞行舰，以分享幸福为目标的「第一次圣诞」计划就此展开。",
-      "startTime": "2026-12-03T17:00:00",
-      "endTime": "2026-12-31T03:59:59",
-      "cover": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20261130/13/13/9552c50a2d8f8850fa598091f63b6943.jpg"
+      "description": "女神部队终于踏入方舟，方舟为她们准备了欢迎会。通关活动关卡获得专用活动道具，可在活动商店兑换招募券、养成材料等奖励（商店兑换至2027-01-21 04:59:59）。STORY II 于2027-01-07 05:00 开放。",
+      "startTime": "2026-12-31T17:00:00",
+      "endTime": "2027-01-21T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "14日签到活动 SCHEDULE IN THE ARK",
+      "kind": "签到活动",
+      "description": "活动期间内任14天每日登入即可获得奖励，累计登入14天可获得高级招募券、养成材料等全部奖励。",
+      "startTime": "2026-12-31T17:00:00",
+      "endTime": "2027-01-21T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "NEW YEAR BONUS活动",
+      "kind": "登录活动",
+      "description": "活动期间每日登入游戏即可参与抽奖（最多7天），赢取珠宝奖励。",
+      "startTime": "2026-12-31T17:00:00",
+      "endTime": "2027-01-16T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "突击狂潮",
+      "kind": "挑战活动",
+      "description": "以单人突击挑战难度为基础展开战斗，依据战斗纪录获得达成奖励与联盟排名奖励；活动期间签到可获得珠宝与成长货币。",
+      "startTime": "2026-12-31T17:00:00",
+      "endTime": "2027-01-28T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "新年FULL BURST DAY活动",
+      "kind": "双倍活动",
+      "description": "新年限定活动期间，拦截战、模拟室中可额外获得一次奖励。",
+      "startTime": "2027-01-01T04:00:00",
+      "endTime": "2027-01-08T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "新年Daily Bonus Reward活动",
+      "kind": "登录活动",
+      "description": "新年活动期间完成每日任务，即可获得招募专用票券。",
+      "startTime": "2027-01-01T04:00:00",
+      "endTime": "2027-01-08T03:59:59",
+      "cover": ""
+    },
+    {
+      "name": "协同作战",
+      "kind": "联合作战",
+      "description": "5人协同挑战BOSS【嚣嘈】，击败BOSS获得的破碎核心可在废铁商店兑换珠宝、养成材料等奖励。",
+      "startTime": "2027-01-01T11:00:00",
+      "endTime": "2027-01-03T22:59:59",
+      "cover": ""
     }
   ]
 }
