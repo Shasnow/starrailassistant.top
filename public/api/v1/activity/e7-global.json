@@ -1,0 +1,105 @@
+{
+  "version": "2026-12",
+  "versionName": "国际服活动",
+  "startTime": "2026-12-10T15:30:00",
+  "endTime": "2027-02-11T10:59:59",
+  "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/7df13121ed9a4e2dafe64406d1b4dc7a.png/webp",
+  "activities": [
+    {
+      "name": "赛姬的启示",
+      "kind": "特别活动",
+      "description": "与新英雄赛姬一起完成任务，领取活动奖励。",
+      "startTime": "2026-12-10T15:30:00",
+      "endTime": "2027-01-07T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/756577d6a7834baeb9e83f885ab6a0e1.png/webp"
+    },
+    {
+      "name": "铁匠阿蒂娜养成记",
+      "kind": "特别活动",
+      "description": "制作并出售装备，提升铁匠铺等级。个人参与期从首次登录起算6周，另有1周宽限期，最迟至活动结束。",
+      "startTime": "2026-12-10T15:30:00",
+      "endTime": "2027-02-11T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f39a9e7fbd2c4ae1b91f76b9d86676cd.png/webp"
+    },
+    {
+      "name": "倪尔预览视频",
+      "kind": "英雄预览",
+      "description": "观看新英雄倪尔的预览视频可获得1个生命之叶。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-07T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "考验殿堂、斗神的战场、远征队",
+      "kind": "赛季战斗副本",
+      "description": "完成本期战斗副本任务，收集暗影信物，在暗影商会兑换道具。",
+      "startTime": "2026-12-31T11:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "新年畅玩（韩国、亚洲、日本）",
+      "kind": "特别活动",
+      "description": "每日游玩累积点数，领取阶段奖励。集齐每日成就奖励箱可获得印章，活动结束后没有补领期。",
+      "startTime": "2027-01-01T02:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1b52e2ae7a094a60959114216bf65059.png/webp"
+    },
+    {
+      "name": "新年畅玩（欧洲）",
+      "kind": "特别活动",
+      "description": "每日游玩累积点数，领取阶段奖励。集齐每日成就奖励箱可获得印章，活动结束后没有补领期。",
+      "startTime": "2027-01-01T11:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1b52e2ae7a094a60959114216bf65059.png/webp"
+    },
+    {
+      "name": "新年畅玩（全球、原石铸界）",
+      "kind": "特别活动",
+      "description": "每日游玩累积点数，领取阶段奖励。集齐每日成就奖励箱可获得印章，活动结束后没有补领期。",
+      "startTime": "2027-01-01T18:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1b52e2ae7a094a60959114216bf65059.png/webp"
+    },
+    {
+      "name": "古代遗产第19季（韩国、亚洲、日本）",
+      "kind": "骑士团冒险",
+      "description": "骑士团满16人且账号达到40级后可参加探险。交易所在探险结束一周后关闭。",
+      "startTime": "2027-01-04T02:00:00",
+      "endTime": "2027-01-18T01:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f614362603914045859016968736f319.webp"
+    },
+    {
+      "name": "古代遗产第19季（欧洲）",
+      "kind": "骑士团冒险",
+      "description": "骑士团满16人且账号达到40级后可参加探险。交易所在探险结束一周后关闭。",
+      "startTime": "2027-01-04T11:00:00",
+      "endTime": "2027-01-18T10:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f614362603914045859016968736f319.webp"
+    },
+    {
+      "name": "古代遗产第19季（全球、原石铸界）",
+      "kind": "骑士团冒险",
+      "description": "骑士团满16人且账号达到40级后可参加探险。交易所在探险结束一周后关闭。",
+      "startTime": "2027-01-04T18:00:00",
+      "endTime": "2027-01-18T17:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f614362603914045859016968736f319.webp"
+    },
+    {
+      "name": "怀抱谎言的灵魂",
+      "kind": "支线故事",
+      "description": "通关第6时代5-8后开放。完成支线关卡、成就和任务，收集活动道具兑换奖励。活动结束后有7天宽限期。",
+      "startTime": "2027-01-07T11:00:00",
+      "endTime": "2027-01-28T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "青血的演舞萝菲「立即前往故事」",
+      "kind": "英雄预览",
+      "description": "通过「立即前往故事」活动可获得1个生命之叶。",
+      "startTime": "2027-01-07T11:00:00",
+      "endTime": "2027-01-28T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/3d41302b5bdd40709bcd665a34bd0b63.png/webp"
+    }
+  ]
+}
