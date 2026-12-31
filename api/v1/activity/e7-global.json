@@ -1,0 +1,161 @@
+{
+  "version": "2026-12",
+  "versionName": "国际服活动",
+  "startTime": "2026-10-31T11:00:00",
+  "endTime": "2027-02-11T10:59:59",
+  "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/7df13121ed9a4e2dafe64406d1b4dc7a.png/webp",
+  "activities": [
+    {
+      "name": "骑士团团战「2026-3赛季」",
+      "kind": "骑士团团战",
+      "description": "赛季结束后，排名前32名的骑士团晋级锦标赛。1月23日11:00起所有服务器进入自由赛季，结束时间另行公告。",
+      "startTime": "2026-10-31T11:00:00",
+      "endTime": "2027-01-23T10:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/fa4faffd80a5445ca1ae926ebb1370f6.jpg"
+    },
+    {
+      "name": "赛姬的启示",
+      "kind": "特别活动",
+      "description": "与新英雄赛姬一起完成任务，领取活动奖励。",
+      "startTime": "2026-12-10T15:30:00",
+      "endTime": "2027-01-07T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/756577d6a7834baeb9e83f885ab6a0e1.png/webp"
+    },
+    {
+      "name": "铁匠阿蒂娜养成记",
+      "kind": "特别活动",
+      "description": "制作并出售装备，提升铁匠铺等级。个人参与期从首次登录起算6周，另有1周宽限期，最迟至活动结束。",
+      "startTime": "2026-12-10T15:30:00",
+      "endTime": "2027-02-11T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f39a9e7fbd2c4ae1b91f76b9d86676cd.png/webp"
+    },
+    {
+      "name": "网页商店欢迎活动",
+      "kind": "网页活动",
+      "description": "前往网页商店可获得1片生命之叶，使用起源石购买商品可获得5片生命之叶。每项任务奖励仅可领取1次。",
+      "startTime": "2026-12-10T15:30:00",
+      "endTime": "2027-01-07T10:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1929005b39484f4c929b4fb9b5f6ee3c.png"
+    },
+    {
+      "name": "倪尔预览视频",
+      "kind": "英雄预览",
+      "description": "观看新英雄倪尔的预览视频可获得1个生命之叶。",
+      "startTime": "2026-12-17T11:00:00",
+      "endTime": "2027-01-07T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "12月30日更新资讯信箱奖励",
+      "kind": "限时奖励",
+      "description": "在游戏信箱内点击12月30日更新资讯链接，可获得2片生命之叶。12月29日起可领取，起始时间按公告发布时间记录。",
+      "startTime": "2026-12-29T18:30:03",
+      "endTime": "2027-01-01T18:30:59",
+      "cover": ""
+    },
+    {
+      "name": "年末全增益（韩国、亚洲、日本）",
+      "kind": "增益活动",
+      "description": "精灵祭坛符文双倍，金币和经验值各增加30%，催化剂交易所点数增加50%。讨伐制作材料掉落几率提高50%（异界难度除外），异界之隙和讨伐异界难度的装备掉落几率提高20%。",
+      "startTime": "2026-12-30T14:30:00",
+      "endTime": "2027-01-05T01:59:59",
+      "cover": ""
+    },
+    {
+      "name": "年末全增益（欧洲）",
+      "kind": "增益活动",
+      "description": "精灵祭坛符文双倍，金币和经验值各增加30%，催化剂交易所点数增加50%。讨伐制作材料掉落几率提高50%（异界难度除外），异界之隙和讨伐异界难度的装备掉落几率提高20%。",
+      "startTime": "2026-12-30T14:30:00",
+      "endTime": "2027-01-05T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "年末全增益（全球、原石铸界）",
+      "kind": "增益活动",
+      "description": "精灵祭坛符文双倍，金币和经验值各增加30%，催化剂交易所点数增加50%。讨伐制作材料掉落几率提高50%（异界难度除外），异界之隙和讨伐异界难度的装备掉落几率提高20%。",
+      "startTime": "2026-12-30T14:30:00",
+      "endTime": "2027-01-05T17:59:59",
+      "cover": ""
+    },
+    {
+      "name": "考验殿堂、斗神的战场、远征队",
+      "kind": "赛季战斗副本",
+      "description": "完成本期战斗副本任务，收集暗影信物，在暗影商会兑换道具。",
+      "startTime": "2026-12-31T11:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "新年祝福邮筒",
+      "kind": "社区活动",
+      "description": "在官方社区活动帖按「昵称/服务器名称/一句新年祝福」留言，1月8日可在游戏信箱领取2片生命之叶。每个账号限参加1次，请勿跨服重复参加。",
+      "startTime": "2026-12-31T18:00:03",
+      "endTime": "2027-01-06T22:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/2300ef7e44c543b7aa90b3f66de05603.jpg"
+    },
+    {
+      "name": "新年畅玩（韩国、亚洲、日本）",
+      "kind": "特别活动",
+      "description": "每日游玩累积点数，领取阶段奖励。集齐每日成就奖励箱可获得印章，活动结束后没有补领期。",
+      "startTime": "2027-01-01T02:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1b52e2ae7a094a60959114216bf65059.png/webp"
+    },
+    {
+      "name": "新年畅玩（欧洲）",
+      "kind": "特别活动",
+      "description": "每日游玩累积点数，领取阶段奖励。集齐每日成就奖励箱可获得印章，活动结束后没有补领期。",
+      "startTime": "2027-01-01T11:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1b52e2ae7a094a60959114216bf65059.png/webp"
+    },
+    {
+      "name": "新年畅玩（全球、原石铸界）",
+      "kind": "特别活动",
+      "description": "每日游玩累积点数，领取阶段奖励。集齐每日成就奖励箱可获得印章，活动结束后没有补领期。",
+      "startTime": "2027-01-01T18:00:00",
+      "endTime": "2027-01-21T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/1b52e2ae7a094a60959114216bf65059.png/webp"
+    },
+    {
+      "name": "古代遗产第19季（韩国、亚洲、日本）",
+      "kind": "骑士团冒险",
+      "description": "骑士团满16人且账号达到40级后可参加探险。交易所在探险结束一周后关闭。",
+      "startTime": "2027-01-04T02:00:00",
+      "endTime": "2027-01-18T01:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f614362603914045859016968736f319.webp"
+    },
+    {
+      "name": "古代遗产第19季（欧洲）",
+      "kind": "骑士团冒险",
+      "description": "骑士团满16人且账号达到40级后可参加探险。交易所在探险结束一周后关闭。",
+      "startTime": "2027-01-04T11:00:00",
+      "endTime": "2027-01-18T10:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f614362603914045859016968736f319.webp"
+    },
+    {
+      "name": "古代遗产第19季（全球、原石铸界）",
+      "kind": "骑士团冒险",
+      "description": "骑士团满16人且账号达到40级后可参加探险。交易所在探险结束一周后关闭。",
+      "startTime": "2027-01-04T18:00:00",
+      "endTime": "2027-01-18T17:59:59",
+      "cover": "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/f614362603914045859016968736f319.webp"
+    },
+    {
+      "name": "怀抱谎言的灵魂",
+      "kind": "支线故事",
+      "description": "通关第6时代5-8后开放。完成支线关卡、成就和任务，收集活动道具兑换奖励。活动结束后有7天宽限期。",
+      "startTime": "2027-01-07T11:00:00",
+      "endTime": "2027-01-28T10:59:59",
+      "cover": ""
+    },
+    {
+      "name": "青血的演舞萝菲「立即前往故事」",
+      "kind": "英雄预览",
+      "description": "通过「立即前往故事」活动可获得1个生命之叶。",
+      "startTime": "2027-01-07T11:00:00",
+      "endTime": "2027-01-28T10:59:59",
+      "cover": "https://image.onstove.com/0x0/d2x8kymwjom7h7.cloudfront.net/live/application_no/96001/default/3d41302b5bdd40709bcd665a34bd0b63.png/webp"
+    }
+  ]
+}

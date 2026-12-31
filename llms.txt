@@ -26,6 +26,8 @@ https://starrailassistant.top/api/v1
 | `ba-cn` | Blue Archive (CN) | 蔚蓝档案（国服） |
 | `ba-jp` | Blue Archive (JP) | 蔚蓝档案（日服） |
 | `ba-global` | Blue Archive (Global) | 蔚蓝档案（国际服） |
+| `e7-cn` | Epic Seven (CN) | 第七史诗（国服） |
+| `e7-global` | Epic Seven (Global) | 第七史诗（国际服） |
 | `ak` | Arknights | 明日方舟 |
 | `end` | Arknights: Endfield | 明日方舟：终末地 |
 | `xtlr` | Stella Sora | 星塔旅人 |
