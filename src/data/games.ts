@@ -126,6 +126,26 @@ export const games: Game[] = [
     },
   },
   {
+    id: "e7-cn",
+    updateMode: "activity",
+    name: { "zh-CN": "第七史诗（国服）", en: "Epic Seven (CN)" },
+    locales: ["zh-CN"],
+    defaultLocale: "zh-CN",
+    dataSources: {
+      all: [{ type: "script", script: "scripts/fetch-e7-activity.mjs" }],
+    },
+  },
+  {
+    id: "e7-global",
+    updateMode: "activity",
+    name: { "zh-CN": "第七史诗（国际服）", en: "Epic Seven (Global)" },
+    locales: ["zh-CN"],
+    defaultLocale: "zh-CN",
+    dataSources: {
+      all: [{ type: "script", script: "scripts/fetch-e7-activity.mjs" }],
+    },
+  },
+  {
     id: "ak",
     updateMode: "activity",
     name: { "zh-CN": "明日方舟", en: "Arknights" },
