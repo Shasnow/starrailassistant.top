@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+description: "Troubleshooting common SRA startup, task configuration, and task execution failures such as Windows Defender blocks, missing .NET Runtime, screenshot failures, and tasks that cannot start."
 sidebar:
   order: 3
 ---

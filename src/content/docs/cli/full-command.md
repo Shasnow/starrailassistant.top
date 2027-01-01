@@ -1,5 +1,6 @@
 ---
 title: 完整命令
+description: "SRA-cli 内置命令速查：task 与 extension 的启动、停止、状态查询及任务列表等完整用法。"
 sidebar:
   order: 2
 ---

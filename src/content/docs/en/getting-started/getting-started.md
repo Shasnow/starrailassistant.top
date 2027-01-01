@@ -1,5 +1,6 @@
 ---
 title: Getting Started
+description: "Step-by-step SRA getting started guide: downloading, adding trust, installing and launching, pre-run setup, task configuration, starting the game, farming, claiming rewards, and account automation modes."
 sidebar:
   order: 1
 ---

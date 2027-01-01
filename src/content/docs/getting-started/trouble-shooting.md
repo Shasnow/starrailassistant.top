@@ -1,5 +1,6 @@
 ---
 title: 问题排查
+description: "SRA 启动、任务配置与任务执行常见故障的排查方法，如 Windows Defender 拦截、.NET Runtime 缺失、截图失败及任务无法执行等。"
 sidebar:
   order: 3
 ---

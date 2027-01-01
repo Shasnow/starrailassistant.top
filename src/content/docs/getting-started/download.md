@@ -1,5 +1,6 @@
 ---
 title: 获取SRA
+description: "SRA 各平台下载与安装方式：Mirror 酱、GitHub Release、夸克网盘、PyPI、uv/pip/pipx、Docker 部署及首次使用与更新说明。"
 sidebar:
   order: 0
 ---

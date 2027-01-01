@@ -1,5 +1,6 @@
 ---
 title: Arguments and Startup
+description: "Command-line arguments, startup commands, and launch scripts for SRA-cli, including how options are passed to the backend and how to list all available options."
 ---
 
 SRA-cli supports starting tasks through command-line arguments, and also supports startup commands and startup scripts.

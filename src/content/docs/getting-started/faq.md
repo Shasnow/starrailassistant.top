@@ -1,5 +1,6 @@
 ---
 title: FAQ
+description: "SRA 常见问题解答，涵盖安装、配置、任务运行、游戏连接等问题的快速定位与说明。"
 sidebar:
   order: 4
 ---

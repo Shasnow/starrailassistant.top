@@ -1,5 +1,6 @@
 ---
 title: Get SRA
+description: "Download and installation options for SRA across platforms: MirrorChyan, GitHub Release, Quark Cloud Drive, PyPI, uv/pip/pipx, Docker deployment, and first-run and update instructions."
 sidebar:
   order: 0
 ---

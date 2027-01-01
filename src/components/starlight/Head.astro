@@ -1,10 +1,22 @@
 ---
-// 覆盖 Starlight 默认 Head，追加 Cloudflare Web Analytics 采集脚本
+// 覆盖 Starlight 默认 Head，追加 Markdown 文档声明与 Cloudflare Web Analytics 采集脚本
 // token 获取方式见 Cloudflare 后台 → Web Analytics → 手动添加代码片段
 import StarlightHead from '@astrojs/starlight/components/Head.astro';
+
+const pathname = Astro.url.pathname;
+const mdHref =
+  pathname === '/'
+    ? '/index.md'
+    : pathname === '/en/'
+      ? '/en/index.md'
+      : `${pathname.replace(/\/$/, '')}.md`;
 ---
 
 <StarlightHead />
+
+{Astro.locals.starlightRoute && (
+  <link rel="alternate" type="text/markdown" href={mdHref} />
+)}
 
 <!-- Cloudflare Web Analytics -->
 <script is:inline type='module'

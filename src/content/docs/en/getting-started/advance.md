@@ -1,5 +1,6 @@
 ---
 title: Advanced Usage
+description: "Advanced SRA usage: multi-account management, custom Currency Wars strategies, extensions, auto dialogue, and task, game launch, hotkey, and display settings."
 sidebar:
   order: 2
 ---

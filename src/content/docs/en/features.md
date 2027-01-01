@@ -1,5 +1,6 @@
 ---
 title: Special Features and Easter Eggs
+description: "Special features and easter eggs in SRA, including random greetings, special background images, and other hidden functions."
 ---
 
 This page collects some of SRA's special features and fun Easter eggs.

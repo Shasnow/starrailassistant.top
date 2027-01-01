@@ -1,5 +1,6 @@
 ---
 title: Full Command Reference
+description: "Quick reference for SRA-cli built-in commands, covering task and extension management such as running, stopping, and checking status."
 sidebar:
   order: 2
 ---

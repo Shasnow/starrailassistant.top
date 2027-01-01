@@ -1,5 +1,6 @@
 ---
 title: 简单使用
+description: "SRA-cli 的安装运行与基本操作，介绍如何直接启动、停止任务并查看任务状态。"
 sidebar:
   order: 1
 ---

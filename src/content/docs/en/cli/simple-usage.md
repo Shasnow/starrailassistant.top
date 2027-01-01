@@ -1,5 +1,6 @@
 ---
 title: Basic Usage
+description: "Basic usage of SRA-cli: how to run and stop tasks directly and check their status from the command line."
 sidebar:
   order: 1
 ---

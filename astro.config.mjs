@@ -1,10 +1,14 @@
 // @ts-check
 import { execFileSync } from "node:child_process";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { dirname, extname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import starlightDocSearch from "@astrojs/starlight-docsearch";
 import vue from "@astrojs/vue";
+
+const SITE = "https://starrailassistant.top";
 
 /** 构建/开发开始前，从 public/api/v1/anno.json 重新生成公告页。 */
 function updatesGenerator() {
@@ -20,9 +24,50 @@ function updatesGenerator() {
   };
 }
 
+/** 构建时把 docs 源 Markdown 镜像到 dist，供 AI / 爬虫直接读取。 */
+function markdownMirror() {
+  const docsDir = fileURLToPath(new URL("./src/content/docs", import.meta.url));
+
+  return {
+    name: "markdown-mirror",
+    hooks: {
+      "astro:build:done": async (
+        /** @type {{ dir: URL; logger: { info: (message: string) => void } }} */
+        { dir, logger }
+      ) => {
+        const outDir = fileURLToPath(dir);
+        let count = 0;
+
+        /** @param {string} current */
+        async function copyDir(current) {
+          for (const item of await readdir(current, { withFileTypes: true })) {
+            const full = join(current, item.name);
+            if (item.isDirectory()) {
+              await copyDir(full);
+              continue;
+            }
+            const ext = extname(item.name).toLowerCase();
+            if (ext !== ".md" && ext !== ".mdx") continue;
+
+            const source = await readFile(full, "utf8");
+            const rel = relative(docsDir, full).split("\\").join("/");
+            const target = join(outDir, rel.replace(/\.mdx?$/i, ".md"));
+            await mkdir(dirname(target), { recursive: true });
+            await writeFile(target, source, "utf8");
+            count += 1;
+          }
+        }
+
+        await copyDir(docsDir);
+        logger.info(`已镜像 ${count} 篇 Markdown 文档`);
+      },
+    },
+  };
+}
+
 // https://astro.build/config
 export default defineConfig({
-  site: "https://starrailassistant.top",
+  site: SITE,
   redirects: {
     "/sra-strategy-site": "/strategy",
   },
@@ -45,6 +90,7 @@ export default defineConfig({
   },
   integrations: [
     updatesGenerator(),
+    markdownMirror(),
     vue(),
     starlight({
       title: "StarRailAssistant",

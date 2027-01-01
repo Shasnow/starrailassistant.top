@@ -1,5 +1,6 @@
 ---
 title: FAQ
+description: "Answers to common SRA questions covering installation, configuration, task execution, and game connection issues."
 sidebar:
   order: 4
 ---
