@@ -1,19 +1,128 @@
-# StarRailAssistant Public API
+# StarRailAssistant
+
+> 崩坏：星穹铁道助手 | 一个基于图像识别的崩铁自动化程序，帮您完成从启动到退出的崩铁日常。
+
+## Documentation
+
+### 简体中文
+
+- [长期公告](https://starrailassistant.top/ann/long-term.md): SRA 常驻公告与使用须知。
+- [隐私政策](https://starrailassistant.top/ann/privacy.md): SRA 收集哪些信息、如何使用、存放于何处。
+- [更新公告](https://starrailassistant.top/ann/updates.md): SRA 各版本更新内容与问题修复记录。
+- [参数与启动](https://starrailassistant.top/cli/argument-and-startup.md): SRA-cli 的命令行参数、启动命令与启动脚本用法，包括参数如何传递给后端及如何查看全部可用选项。
+- [完整命令](https://starrailassistant.top/cli/full-command.md): SRA-cli 内置命令速查：task 与 extension 的启动、停止、状态查询及任务列表等完整用法。
+- [简单使用](https://starrailassistant.top/cli/simple-usage.md): SRA-cli 的安装运行与基本操作，介绍如何直接启动、停止任务并查看任务状态。
+- [特色功能与彩蛋](https://starrailassistant.top/features.md): SRA 的特色功能与趣味彩蛋：随机问候语、特殊背景图片及隐藏小功能列表。
+- [进阶操作](https://starrailassistant.top/getting-started/advance.md): SRA 进阶使用指南：多账号托管、货币战争自定义攻略、扩展功能、自动对话及任务/游戏/快捷键/显示设置。
+- [获取SRA](https://starrailassistant.top/getting-started/download.md): SRA 各平台下载与安装方式：Mirror 酱、GitHub Release、夸克网盘、PyPI、uv/pip/pipx、Docker 部署及首次使用与更新说明。
+- [FAQ](https://starrailassistant.top/getting-started/faq.md): SRA 常见问题解答，涵盖安装、配置、任务运行、游戏连接等问题的快速定位与说明。
+- [开始使用](https://starrailassistant.top/getting-started/getting-started.md): SRA 基础教程：从下载、安装启动到运行、任务配置、启动游戏、清体力、领取奖励、差分宇宙、货币战争的完整操作与配置流程。
+- [问题排查](https://starrailassistant.top/getting-started/trouble-shooting.md): SRA 启动、任务配置与任务执行常见故障的排查方法，如 Windows Defender 拦截、.NET Runtime 缺失、截图失败及任务无法执行等。
+- [在 AUTO-MAS 中调度 SRA](https://starrailassistant.top/guides/auto-mas.md): 在AUTO中调度SRA
+- [用 Docker 部署 SRA-server](https://starrailassistant.top/guides/docker.md): 在 Linux 上用 Docker 部署 SRA-server（WebUI + HTTP API + MCP），含云游戏配置、数据持久化与镜像更新
+- [使用 Windows 计划任务程序启动 SRA](https://starrailassistant.top/guides/startup.md): 如何使用 Windows 计划任务程序以管理员权限自动启动或定时运行 SRA-cli，实现开机自启。
+- [欢迎](https://starrailassistant.top/index.md): 崩坏：星穹铁道助手 一个基于图像识别的崩铁自动化程序，帮您完成从启动到退出的崩铁日常。
+- [加入我们](https://starrailassistant.top/join-us.md): 参与 StarRailAssistant 的开发、测试与文档维护
+- [SRA Server API](https://starrailassistant.top/reference/api-reference.md): SRA 服务端 REST API 的端点、请求体与响应格式
+- [扩展生命周期](https://starrailassistant.top/reference/extension/lifecycle.md): 扩展从注册、配置加载、运行、停止到热重载与卸载的完整状态变化
+- [扩展本地化](https://starrailassistant.top/reference/extension/localization.md): 用 locales 目录为扩展的展示名、配置字段说明与枚举标签提供多语言文案
+- [扩展市场](https://starrailassistant.top/reference/extension/market.md): 搜索、安装、升级与卸载社区扩展，以及索引缓存、包结构与安装行为
+- [扩展仓库、联调与发布](https://starrailassistant.top/reference/extension/repository-and-release.md): 作者仓库与索引仓库的分工、清单规范、本地索引联调，以及发布与 CI 校验流程
+- [扩展扫描与注册](https://starrailassistant.top/reference/extension/scan-and-register.md): 扩展目录如何被发现、导入、注册、热重载，以及配置与本地化如何同步
+- [SRA 公共 API](https://starrailassistant.top/reference/public-api.md): SRA 提供免费、无需注册、无需 API 密钥的公开 REST API，以 JSON 返回崩坏：星穹铁道、原神、绝区零、鸣潮等游戏的当前版本与活动时间数据，支持中英双语。
+- [颜色检测](https://starrailassistant.top/reference/sracore/color-detection.md): SRA 中基于 HSV 的颜色目标检测
+- [事件监听器](https://starrailassistant.top/reference/sracore/event-listener.md): SRA 中的全局键盘事件监听与热键注册
+- [辅助方法](https://starrailassistant.top/reference/sracore/helper-methods.md): Waitable、wait_any 与 do_while 等通用控制工具
+- [键盘操作](https://starrailassistant.top/reference/sracore/keyboard-operations.md): SRA 中的按键、长按与剪贴板操作
+- [日志](https://starrailassistant.top/reference/sracore/logging.md): SRA 的日志系统、输出位置与调试方式
+- [鼠标操作](https://starrailassistant.top/reference/sracore/mouse-operations.md): SRA 中的点击、移动、拖拽与滚轮操作
+- [操作器与工厂](https://starrailassistant.top/reference/sracore/operator-factory.md): SRA 中的操作器、操作器工厂、操作器类型
+- [光学字符识别(OCR)](https://starrailassistant.top/reference/sracore/optical-character-recognition.md): SRA 中的光学字符识别功能
+- [矩形检测](https://starrailassistant.top/reference/sracore/rectangle-detection.md): SRA 中基于边缘的矩形目标检测
+- [区域与盒子](https://starrailassistant.top/reference/sracore/region-and-box.md): Region 与 Box 数据结构及其使用方式
+- [字符串匹配器](https://starrailassistant.top/reference/sracore/string-matcher.md): SRA 中的文本匹配策略与辅助函数
+- [模板匹配](https://starrailassistant.top/reference/sracore/template-match.md): SRA 中检测目标的一种方法
+- [窗口与窗口上下文](https://starrailassistant.top/reference/sracore/window-context.md): SRA 中的窗口定位与管理
+- [认证与安全](https://starrailassistant.top/server/authentication.md): SRA 服务端的访问令牌、保护范围与访客模式
+- [MCP 工具](https://starrailassistant.top/server/mcp.md): 通过 MCP 协议让 AI 客户端控制 SRA
+- [简单使用](https://starrailassistant.top/server/simple-usage.md): 启动 SRA 服务端，通过 WebUI、HTTP API 与 MCP 控制 SRA
+- [Web UI](https://starrailassistant.top/server/webui.md): SRA 的网页控制面板
+- [赞助](https://starrailassistant.top/sponsor.md): 支持 StarRailAssistant 持续维护与更新
+- [添加自定义命令](https://starrailassistant.top/tutorials/add-custom-command.md): 教程：基于 cmd2 的动态发现与 CommandSet 机制，在 SRA 中编写、注册并测试自定义 CLI 命令。
+- [添加自定义任务](https://starrailassistant.top/tutorials/add-custom-task.md): 教程：继承 BaseTask 并使用 @task 装饰器，在 tasks/ 目录中实现、注册和调试自定义自动化任务。
+- [添加扩展](https://starrailassistant.top/tutorials/add-extension.md): 教程：通过 BaseExtension、@extension 装饰器与扩展目录包，在 SRA 中创建带配置、钩子、本地化和后台运行能力的扩展。
+- [添加界面语言](https://starrailassistant.top/tutorials/add-localization.md): 教程：为 SRA 新增界面语言，包括后端资源、桌面端与 WebUI 的本地化文件修改及校验方法。
+- [制作和添加自定义货币战争攻略](https://starrailassistant.top/tutorials/make_strategy.md): 教程：编写并添加自定义货币战争攻略，介绍攻略文件结构、放置位置与在 SRA 中的调用方式。
+- [从源码运行 SRA CLI](https://starrailassistant.top/tutorials/run-cli-from-src.md): 教程：准备开发环境并从源码初始化、运行 SRA CLI，以及常见运行问题的处理。
+- [从源代码运行 SRA 图形化界面](https://starrailassistant.top/tutorials/run-gui-from-src.md): 教程：准备开发环境并从源码构建运行 SRA 桌面端图形界面，以及常见运行问题的处理。
+
+### English
+
+- [Welcome](https://starrailassistant.top/en/index.md): StarRailAssistant — An image-recognition-based automation tool for Honkai: Star Rail that handles your daily routine from launch to exit.
+- [Long-Term Announcements](https://starrailassistant.top/en/ann/long-term.md): Standing announcements and usage notes for SRA.
+- [Privacy Policy](https://starrailassistant.top/en/ann/privacy.md): What information SRA collects, how it is used, and where it is stored.
+- [Arguments and Startup](https://starrailassistant.top/en/cli/argument-and-startup.md): Command-line arguments, startup commands, and launch scripts for SRA-cli, including how options are passed to the backend and how to list all available options.
+- [Full Command Reference](https://starrailassistant.top/en/cli/full-command.md): Quick reference for SRA-cli built-in commands, covering task and extension management such as running, stopping, and checking status.
+- [Basic Usage](https://starrailassistant.top/en/cli/simple-usage.md): Basic usage of SRA-cli: how to run and stop tasks directly and check their status from the command line.
+- [Special Features and Easter Eggs](https://starrailassistant.top/en/features.md): Special features and easter eggs in SRA, including random greetings, special background images, and other hidden functions.
+- [Advanced Usage](https://starrailassistant.top/en/getting-started/advance.md): Advanced SRA usage: multi-account management, custom Currency Wars strategies, extensions, auto dialogue, and task, game launch, hotkey, and display settings.
+- [Get SRA](https://starrailassistant.top/en/getting-started/download.md): Download and installation options for SRA across platforms: MirrorChyan, GitHub Release, Quark Cloud Drive, PyPI, uv/pip/pipx, Docker deployment, and first-run and update instructions.
+- [FAQ](https://starrailassistant.top/en/getting-started/faq.md): Answers to common SRA questions covering installation, configuration, task execution, and game connection issues.
+- [Getting Started](https://starrailassistant.top/en/getting-started/getting-started.md): Step-by-step SRA getting started guide: downloading, adding trust, installing and launching, pre-run setup, task configuration, starting the game, farming, claiming rewards, and account automation modes.
+- [Troubleshooting](https://starrailassistant.top/en/getting-started/trouble-shooting.md): Troubleshooting common SRA startup, task configuration, and task execution failures such as Windows Defender blocks, missing .NET Runtime, screenshot failures, and tasks that cannot start.
+- [Scheduling SRA in AUTO-MAS](https://starrailassistant.top/en/guides/auto-mas.md): Scheduling SRA in AUTO
+- [Deploying SRA-server with Docker](https://starrailassistant.top/en/guides/docker.md): Deploy SRA-server (WebUI + HTTP API + MCP) on Linux with Docker, including cloud game configuration, data persistence, and image updates
+- [Launching SRA with Windows Task Scheduler](https://starrailassistant.top/en/guides/startup.md): How to use Windows Task Scheduler to launch SRA-cli with administrator privileges for auto-start or scheduled runs.
+- [Join Us](https://starrailassistant.top/en/join-us.md): Take part in developing, testing, and maintaining the documentation of StarRailAssistant
+- [SRA Server API](https://starrailassistant.top/en/reference/api-reference.md): Endpoints, request bodies, and response formats of the SRA server REST API
+- [Extension Lifecycle](https://starrailassistant.top/en/reference/extension/lifecycle.md): The complete lifecycle of an extension, from registration and configuration to running, stopping, hot reload, and uninstallation
+- [Extension Localization](https://starrailassistant.top/en/reference/extension/localization.md): Use a locales directory to provide multilingual display names, field descriptions, and enum labels for an extension
+- [Extension Market](https://starrailassistant.top/en/reference/extension/market.md): Search, install, upgrade, and uninstall community extensions, including index caching, package layout, and installation behavior
+- [Extension Repository, Integration, and Publishing](https://starrailassistant.top/en/reference/extension/repository-and-release.md): Separation between author and index repositories, manifest rules, local index testing, and the release and CI validation flow
+- [Extension Scanning and Registration](https://starrailassistant.top/en/reference/extension/scan-and-register.md): How extension directories are discovered, imported, registered, and hot-reloaded, and how configuration and localization stay in sync
+- [SRA Public API](https://starrailassistant.top/en/reference/public-api.md): Free public REST API by StarRailAssistant — no signup, no API key required. Get current game version and in-game event data as JSON for Honkai: Star Rail, Genshin Impact, Zenless Zone Zero, Wuthering Waves, and more.
+- [Color Detection](https://starrailassistant.top/en/reference/sracore/color-detection.md): HSV-based color target detection in SRA
+- [Event listener](https://starrailassistant.top/en/reference/sracore/event-listener.md): Global keyboard event listening and hotkey registration in SRA
+- [Helper methods](https://starrailassistant.top/en/reference/sracore/helper-methods.md): Generic control utilities such as Waitable, wait_any, and do_while
+- [Keyboard operations](https://starrailassistant.top/en/reference/sracore/keyboard-operations.md): Key presses, holds, and clipboard operations in SRA
+- [Logging](https://starrailassistant.top/en/reference/sracore/logging.md): SRA's logging system, output locations, and debugging methods
+- [Mouse operations](https://starrailassistant.top/en/reference/sracore/mouse-operations.md): Click, move, drag, and scroll operations in SRA
+- [Operators and the Factory](https://starrailassistant.top/en/reference/sracore/operator-factory.md): Operators, the operator factory, and operator types in SRA
+- [Optical Character Recognition (OCR)](https://starrailassistant.top/en/reference/sracore/optical-character-recognition.md): Optical character recognition in SRA
+- [Rectangle Detection](https://starrailassistant.top/en/reference/sracore/rectangle-detection.md): Edge-based rectangle target detection in SRA
+- [Regions and Boxes](https://starrailassistant.top/en/reference/sracore/region-and-box.md): The Region and Box data structures and how to use them
+- [String Matchers](https://starrailassistant.top/en/reference/sracore/string-matcher.md): Text matching strategies and helper functions in SRA
+- [Template Matching](https://starrailassistant.top/en/reference/sracore/template-match.md): A way to locate targets in SRA
+- [Window and Window Context](https://starrailassistant.top/en/reference/sracore/window-context.md): Locating and managing the target window in SRA
+- [Authentication and Security](https://starrailassistant.top/en/server/authentication.md): Access tokens, protected scope, and visitor mode for the SRA server
+- [MCP Tools](https://starrailassistant.top/en/server/mcp.md): Let AI clients control SRA through the MCP protocol
+- [Quick Start](https://starrailassistant.top/en/server/simple-usage.md): Start the SRA server and control SRA through the WebUI, HTTP API, and MCP
+- [Web UI](https://starrailassistant.top/en/server/webui.md): SRA's web control panel
+- [Sponsor](https://starrailassistant.top/en/sponsor.md): Support the ongoing maintenance and updates of StarRailAssistant
+- [Adding Custom Commands](https://starrailassistant.top/en/tutorials/add-custom-command.md): Tutorial: create, register, and test custom CLI commands in SRA using the cmd2 dynamic discovery and CommandSet mechanism.
+- [Adding Custom Tasks](https://starrailassistant.top/en/tutorials/add-custom-task.md): Tutorial: subclass BaseTask and use the @task decorator to implement, register, and debug custom automation tasks in the tasks/ directory.
+- [Adding Extensions](https://starrailassistant.top/en/tutorials/add-extension.md): Tutorial: build SRA extensions with BaseExtension, the @extension decorator, and extension package folders, including configuration, hooks, localization, and background extensions.
+- [Adding a UI Language](https://starrailassistant.top/en/tutorials/add-localization.md): Tutorial: add a new UI language to SRA by updating backend resources, the desktop app, and WebUI localization files, then validating the changes.
+- [Creating and Adding Custom Currency Wars Strategies](https://starrailassistant.top/en/tutorials/make_strategy.md): Tutorial: write and add a custom Currency Wars strategy, covering the strategy file format, where to place it, and how SRA loads it.
+- [Running SRA CLI from Source](https://starrailassistant.top/en/tutorials/run-cli-from-src.md): Tutorial: set up a development environment, initialize SRA CLI from source, run it, and fix common issues.
+- [Running the SRA GUI from Source](https://starrailassistant.top/en/tutorials/run-gui-from-src.md): Tutorial: set up a development environment, build and run the SRA desktop GUI from source, and fix common issues.
+
+## Public API
 
 Free, key-less public REST API serving current game version and in-game event data as JSON. Data is extracted from official game announcements and manually verified by the community. No signup or API key required.
 
-## Base URL
+### Base URL
 
 ```
 https://starrailassistant.top/api/v1
 ```
 
-## Endpoints
+### Endpoints
 
 - `GET /activity/{game}.json` — activity data in the default locale (zh-CN), e.g. `/activity/sr.json`
 - `GET /activity/{game}-{locale}.json` — activity data in a specific locale, e.g. `/activity/sr-en-US.json`
 
-## Games
+### Games
 
 | id         | game                      | 中文名             |
 | ---------- | ------------------------- | ------------------ |
@@ -41,7 +150,7 @@ https://starrailassistant.top/api/v1
 | `ap` | Azur Promilia | 蓝色星原：旅谣 |
 | `sp` | Silver Palace | 白银之城 |
 
-## Response schema
+### Response schema
 
 ```json
 {
@@ -63,7 +172,7 @@ https://starrailassistant.top/api/v1
 }
 ```
 
-## Optional
+### Optional
 
 - Docs (zh-CN): https://starrailassistant.top/reference/public-api/
 - Docs (en-US): https://starrailassistant.top/en/reference/public-api/
