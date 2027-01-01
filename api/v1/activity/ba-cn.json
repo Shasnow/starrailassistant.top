@@ -1,18 +1,10 @@
 {
-  "version": "2026-12",
+  "version": "2027-01",
   "versionName": "国服活动",
-  "startTime": "2026-12-17T14:00:00",
+  "startTime": "2026-12-18T14:00:00",
   "endTime": "2027-02-04T04:00:59",
   "cover": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp",
   "activities": [
-    {
-      "name": "活动【魔法少女Heavy Caliber ～埃拉的野心与正义的资格～】",
-      "kind": "活动",
-      "description": "",
-      "startTime": "2026-12-17T14:00:00",
-      "endTime": "2026-12-31T14:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/7bfa7f8cde1d23f48577fa7acb6f035aab7b7a67.webp"
-    },
     {
       "name": "无限制决战：【提翡瑞 • 弹力装甲】",
       "kind": "爬塔",
@@ -30,20 +22,20 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
-      "name": "复刻活动【月华梦骚】",
-      "kind": "活动",
-      "description": "",
-      "startTime": "2026-12-31T14:00:00",
-      "endTime": "2027-01-07T14:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
-    },
-    {
       "name": "大决战：【希罗尼穆斯 • 街区战】",
       "kind": "总力大决",
       "description": "",
       "startTime": "2026-12-31T14:00:00",
       "endTime": "2027-01-05T04:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/57889bfa97213a5ff0c7296fb54c00dc66924602.webp"
+    },
+    {
+      "name": "复刻活动【月华梦骚】",
+      "kind": "活动",
+      "description": "",
+      "startTime": "2026-12-31T14:00:00",
+      "endTime": "2027-01-07T14:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
     },
     {
       "name": "【任务（困难难度）】道具掉落量2倍",
@@ -70,6 +62,14 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/b11ef2b3e2aa6f386cdb2623d4e7c20cb2cadf0f.webp"
     },
     {
+      "name": "无限制决战：【获刻玛 • 重装甲】",
+      "kind": "爬塔",
+      "description": "",
+      "startTime": "2027-01-07T14:00:00",
+      "endTime": "2027-02-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/9ab2d26207cd9029e954372d39815f4ebbc4b4fb.webp"
+    },
+    {
       "name": "活动【冬日天空下的文艺复兴 ～关于健全文化交流的探讨～】",
       "kind": "活动",
       "description": "",
@@ -84,14 +84,6 @@
       "startTime": "2027-01-07T14:00:00",
       "endTime": "2027-01-14T04:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/8224c302d3d59179adec1616f3b7af23ba24fe9f.webp"
-    },
-    {
-      "name": "无限制决战：【获刻玛 • 重装甲】",
-      "kind": "爬塔",
-      "description": "",
-      "startTime": "2027-01-07T14:00:00",
-      "endTime": "2027-02-04T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/9ab2d26207cd9029e954372d39815f4ebbc4b4fb.webp"
     },
     {
       "name": "【特别委托】道具掉落量2倍",
