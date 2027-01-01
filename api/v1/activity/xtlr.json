@@ -6,14 +6,6 @@
   "cover": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/21/YX6mnKRb.jpg",
   "activities": [
     {
-      "name": "「猎影合围Beta」",
-      "kind": "挑战活动",
-      "description": "围猎任务在此，是勇者便揭下这份委托，参与这场战斗吧！完成或协助围猎可获得4星秘纹[柠柚好奇]、[季节波形]、[星章抛光剂]、[纹章提升材料]等奖励。参与条件：权限等级≥9",
-      "startTime": "2026-12-01T04:00:00",
-      "endTime": "2027-01-01T03:59:59",
-      "cover": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/11/27/K2a4mnA7.jpg"
-    },
-    {
       "name": "「雪夜对决·梦幻舞台的嫌疑人X」",
       "kind": "版本限时活动",
       "description": "收看雪愿节特别节目，完成活动任务、前往活动商店使用[雪愿铃铛]兑换物资可获得五星秘纹[谢幕时刻]、称号[雪夜对决·梦幻舞台的嫌疑人X]、[星之砂]、[青空礼券]、[星章抛光剂]、[圣洁之滴]、专属互动家具[烤制神器]、旅人与秘纹提升材料等奖励（活动商店兑换至2027/01/12 10:59）。",
@@ -100,6 +92,14 @@
       "startTime": "2027-01-01T04:00:00",
       "endTime": "2027-01-30T22:59:59",
       "cover": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/25/rZueegVx.jpg"
+    },
+    {
+      "name": "「猎影合围」",
+      "kind": "挑战活动",
+      "description": "围猎任务在此，是勇者便揭下这份委托，参与这场战斗吧！完成或协助围猎可获得4星秘纹[柠柚好奇]、[季节波形]、[星章抛光剂]、[纹章提升材料]等奖励。参与条件：权限等级≥9",
+      "startTime": "2027-01-01T04:00:00",
+      "endTime": "2027-02-01T03:59:59",
+      "cover": "https://webcnstatic.yostar.net/web-cms-test/upload/content/2026/12/28/U5INrCOS.jpg"
     },
     {
       "name": "「紧急悬赏」",
