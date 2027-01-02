@@ -3,7 +3,7 @@
   "versionName": "国服活动",
   "startTime": "2026-12-18T14:00:00",
   "endTime": "2027-02-04T04:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp",
+  "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp",
   "activities": [
     {
       "name": "无限制决战：【提翡瑞 • 弹力装甲】",
@@ -36,14 +36,6 @@
       "startTime": "2026-12-31T14:00:00",
       "endTime": "2027-01-07T14:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/bdd0ccbb740b6da3d9bf188ffb084871a8ac7ca0.webp"
-    },
-    {
-      "name": "【任务（困难难度）】道具掉落量2倍",
-      "kind": "多倍活动",
-      "description": "",
-      "startTime": "2027-01-01T04:00:00",
-      "endTime": "2027-01-04T04:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     },
     {
       "name": "【任务（困难难度）】道具掉落量2倍",
@@ -148,6 +140,14 @@
       "startTime": "2027-01-28T14:00:00",
       "endTime": "2027-02-04T04:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/77b96bc6550529c94fe5d9d7ca9027b33fbf7033.webp"
+    },
+    {
+      "name": "【任务（困难难度）】道具掉落量2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2027-02-01T04:00:00",
+      "endTime": "2027-02-04T04:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/f5956638e4efd9023218dc1245ebace7302ebc47.webp"
     }
   ]
 }
