@@ -1,9 +1,9 @@
 {
-  "version": "2026-12",
+  "version": "2027-01",
   "versionName": "国际服活动",
   "startTime": "2026-12-09T10:00:00",
   "endTime": "2027-01-05T10:00:59",
-  "cover": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp",
+  "cover": "https://resource.starrailassistant.top/ba/activity/f0a6827e839d2b9c19b2bb99fd1b1b8abc5eb158.jpg",
   "activities": [
     {
       "name": "霍刻玛(特殊装甲)",
@@ -22,20 +22,20 @@
       "cover": "https://resource.starrailassistant.top/ba/activity/3252455568efaeacbcd37149aa7efeb14fe27f22.png"
     },
     {
+      "name": "特殊任务2倍",
+      "kind": "多倍活动",
+      "description": "",
+      "startTime": "2026-12-29T03:00:00",
+      "endTime": "2027-01-05T03:00:59",
+      "cover": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp"
+    },
+    {
       "name": "大决战 - 白&黑(城镇战)",
       "kind": "总力大决",
       "description": "",
       "startTime": "2026-12-29T10:00:00",
       "endTime": "2027-01-05T10:00:59",
       "cover": "https://resource.starrailassistant.top/ba/activity/f0a6827e839d2b9c19b2bb99fd1b1b8abc5eb158.jpg"
-    },
-    {
-      "name": "特殊任务2倍",
-      "kind": "多倍活动",
-      "description": "",
-      "startTime": "2026-12-29T10:00:00",
-      "endTime": "2027-01-05T10:00:59",
-      "cover": "https://resource.starrailassistant.top/ba/activity/4b3a638fc3609d1f04dadd11f2fccc72273327c9.webp"
     }
   ]
 }
